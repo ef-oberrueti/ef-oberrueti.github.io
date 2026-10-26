@@ -36,5 +36,5 @@ Wir freuen uns über alle, die Teil unserer Initiative werden und gemeinsam mit 
 
 **Präsidentin** | Dina Matter
 **Aktuarin** | Eveline J.
-**Kassierin** | Melanie Bensegger
+**Kassierin** | Anne Köppel
 
