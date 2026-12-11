@@ -1025,15 +1025,27 @@ strong {
   border-bottom: 1px solid var(--line);
 }
 
+/* Titelfoto oben in der Projektseite */
+.prose .page-cover {
+  display: block;
+  width: calc(100% + 2 * clamp(1.5rem, 4vw, 3rem));
+  max-width: none;
+  margin: calc(-1 * clamp(1.5rem, 4vw, 3rem)) calc(-1 * clamp(1.5rem, 4vw, 3rem)) 2rem;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius) var(--radius) 0 0;
+  box-shadow: none;
+}
+
 /* Flyer in den Projektseiten: auf dem Handy volle Breite */
 @media (max-width: 40rem) {
-  .prose img {
+  .prose img:not(.page-cover) {
     width: 100% !important;
   }
 }
 
-/* Projekt-Übersicht: Titelbilder ohne Datum füllen das Feld ganz aus */
-.project-card .event-media {
+/* Fotos ohne Datum (cover:) füllen das Bildfeld ganz aus */
+.event-media.is-photo {
   aspect-ratio: 4 / 3;
 }
 

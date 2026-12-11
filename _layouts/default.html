@@ -38,6 +38,9 @@
         <div class="page-body">
             <div class="wrap wrap-narrow">
                 <article class="prose">
+                    {%- if page.collection == "events" and page.cover %}
+                    <img class="page-cover" src="/assets/img/{{ page.cover }}" alt="">
+                    {%- endif %}
                     {{ content }}
                 </article>
             </div>

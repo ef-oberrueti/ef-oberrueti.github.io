@@ -24,6 +24,3 @@ Sportliche Grüße,
 Das "Turnhalle für Alle"-Team vom Elternforum Oberrüti  
 
 *Die Kinder werden in der Turnhalle betreut. Versicherung ist Sache des Teilnehmers. Es können Fotos für die Berichtserstattung gemacht werden. Sollten Sie oder Ihr Kind nicht damit  einverstanden sein, im lokalen Anzeiger abgelichtet zu erscheinen, melden Sie uns das bitte direkt beim Event. Wir fragen die Kinder jeweils direkt am Event.*
-{:refdef: style="text-align: center;"}
-![image](/assets/img/{{page.flyer}}){:width="50%" text-align=center}
-{: refdef}

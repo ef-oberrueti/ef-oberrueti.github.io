@@ -34,9 +34,3 @@ Die Turnzwerge bieten einen Ort zum **Spielen, Bewegen und Lachen** für die Kle
 Wir freuen uns auf zahlreiches Erscheinen und gemeinsame Momente voller Bewegung und Freude!
 
 Das Elternforum Oberrüti-Team
-
-{:refdef: style="text-align: center;"}
-![image](/assets/img/{{page.flyer}}){:width="50%" text-align=center}
-{: refdef}
-
-[Flyer als PDF herunterladen](/assets/img/Flyer_Turnzwerge_2026.pdf){:target="_blank"}

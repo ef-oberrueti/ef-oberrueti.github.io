@@ -83,10 +83,14 @@ description: Elternforum Oberrüti - Gemeinsam für unsere Kinder und Familien �
         {{ weekdays[from_wd] }}, {{ event.from | date: "%-d" }}. {{ months[from_month] }} {{ event.from | date: "%Y" }}
         {%- if event.to %} – {% assign to_month = event.to | date: "%-m" | minus: 1 %}{{ event.to | date: "%-d" }}. {{ months[to_month] }} {{ event.to | date: "%Y" }}{% endif %}
       {%- endcapture %}
+      {%- comment %} Foto aus der Projektseite (cover:) bevorzugen, sonst das Bild aus events.yml {% endcomment %}
+      {%- assign event_slug = event.link | split: "/" | last | remove: ".html" %}
+      {%- assign project = site.events | where: "slug", event_slug | first %}
+      {%- assign pic = project.cover | default: event.cover %}
       <li class="card event-item" data-event-from="{{ event.from }}" data-event-to="{{ event.to }}">
-        <div class="event-media" style="--img: url('/assets/img/{{ event.cover }}')">
+        <div class="event-media{% if project.cover %} is-photo{% endif %}" style="--img: url('/assets/img/{{ pic }}')">
           <div class="date-badge"><span class="d">{{ event.from | date: "%-d" }}</span><span class="m">{{ months_short[from_month] }}</span></div>
-          <img src="/assets/img/{{ event.cover }}" alt="" loading="lazy">
+          <img src="/assets/img/{{ pic }}" alt="" loading="lazy">
         </div>
         <div class="card-body">
           <div class="card-meta">{{ when }}</div>
@@ -161,6 +165,7 @@ description: Elternforum Oberrüti - Gemeinsam für unsere Kinder und Familien �
         '<div class="next-body"><div class="next-date"></div><div class="next-title"></div></div>';
       var media = card.querySelector('.event-media');
       media.style.cssText = first.querySelector('.event-media').style.cssText;
+      media.className = first.querySelector('.event-media').className;
       var copy = img.cloneNode();
       copy.removeAttribute('loading');
       media.appendChild(copy);

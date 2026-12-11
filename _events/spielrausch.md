@@ -35,9 +35,3 @@ Für alle! Egal ob Spieleneuling oder Brettspielprofi - beim Spielrausch ist jed
 Wir freuen uns auf einen spielerischen Tag mit euch!
 
 Euer Elternforum Oberrüti
-
-{:refdef: style="text-align: center;"}
-![image](/assets/img/{{page.flyer}}){:width="50%" text-align=center}
-{: refdef}
-
-[Flyer als PDF herunterladen](/assets/img/Flyer_Spielrausch_2026.pdf){:target="_blank"}
