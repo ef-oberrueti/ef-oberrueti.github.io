@@ -2,7 +2,7 @@
 layout: default
 title: Turnhalle für Alle
 short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntagmorgen in der Doppelturnhalle.
-cover: TfA_Cover1.webp  # Bild ohne Datum für die Projektübersicht
+cover: turnhalle-cover.webp  # Bild ohne Datum für die Projektübersicht (Foto Doppelturnhalle Oberrüti)
 flyer: Flyer - Turnhalle Für Alle.png
 description: Ein Sonntagvormittag voller Spiel, Spaß und Sport für Kinder der 1. bis 6. Klasse in Oberrüti.
 keywords: Eltern, Kinder, Schule, Oberrüti, Turnhalle für Alle, Offene Turnhalle, Sport, Spass
