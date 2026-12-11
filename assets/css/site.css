@@ -1032,9 +1032,13 @@ strong {
   }
 }
 
-/* Projekt-Übersicht */
+/* Projekt-Übersicht: Titelbilder ohne Datum füllen das Feld ganz aus */
 .project-card .event-media {
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 3;
+}
+
+.event-media.is-photo img {
+  object-fit: cover;
 }
 
 /* --------------------------------------------------------------------------

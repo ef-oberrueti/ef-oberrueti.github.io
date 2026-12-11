@@ -2,6 +2,7 @@
 layout: default
 title: Kinder Flohmarkt
 short: Verkaufe deine Spielsachen und Bücher und/oder kauf dir neue :-)
+cover: buecher-flohmi1.webp  # Bild ohne Datum für die Projektübersicht
 flyer: Flyer_KinderFlohmarkt_2026.webp
 description: Kinder verkaufen und kaufen Bücher und Spielzeug auf dem Schulhaus-Pausenplatz in Oberrüti.
 keywords: Bücher, Spielzeug, Flohmarkt, Eltern, Kinder, Schule, Oberrüti, Spass

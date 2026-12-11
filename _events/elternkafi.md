@@ -2,6 +2,7 @@
 layout: default
 title: Elternkafi 1. Schultag
 short: Knüpfe am 1. Schultag mit anderen Eltern Kontakte!
+cover: elternkaffee_opt.jpg  # Bild ohne Datum für die Projektübersicht
 flyer: Elternkafi.webp
 description: Austausch und Kontakte für Eltern bei Kaffee und Kuchen am ersten Schultag in Oberrüti.
 keywords: Eltern, Elternkafi, Kaffee, Kinder, Schule, Oberrüti, 1. Schultag, erster Schultag, Schulstart, Start

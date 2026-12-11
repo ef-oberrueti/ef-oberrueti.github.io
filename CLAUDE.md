@@ -50,6 +50,7 @@ Installs Ruby gems specified in the Gemfile.
 
 **Data Files** (`_data/`):
 - `events.yml` - Event entries organized by year
+- Event pages may set `cover:` (image without date) used on the projects overview instead of `flyer:`
 - `navigation.yml` - Navigation menu items (Home, Projekte, Verein, Mitglied werden; `cta: true` = highlighted button)
 - `altersgruppen.yml` - "Für jedes Alter" cards on the homepage
 

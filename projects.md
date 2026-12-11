@@ -14,9 +14,10 @@ keywords: Bücher, Spielzeug, Flohmarkt, Eltern, Elternkafi, Kaffee, FerienSpass
   <div class="wrap">
     <ul class="card-grid">
       {%- for project in site.events %}{% unless project.hide_from_projects %}
+      {%- assign pic = project.cover | default: project.flyer %}
       <li class="card project-card">
-        <div class="event-media" style="--img: url('/assets/img/{{ project.flyer }}')">
-          <img src="/assets/img/{{ project.flyer }}" alt="" loading="lazy">
+        <div class="event-media{% if project.cover %} is-photo{% endif %}" style="--img: url('/assets/img/{{ pic }}')">
+          <img src="/assets/img/{{ pic }}" alt="" loading="lazy">
         </div>
         <div class="card-body">
           <h2 class="card-title"><a href="{{ project.url }}">{{ project.title }}</a></h2>
