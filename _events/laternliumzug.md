@@ -2,6 +2,7 @@
 layout: default
 title: Laternliumzug
 short: Kommt mit euren Laternen und lasst Oberrüti im Lichterglanz erstrahlen!
+cover: laternliumzug-cover.webp  # Bild ohne Datum für die Projektübersicht (Unsplash)
 flyer: laternliumzug.webp
 description: Laternenumzug mit Familie und Freunden durch Oberrüti – eine gemütliche Route mit Waldstrecke und Fackelbeleuchtung.
 keywords: Laternliumzug, Liechtliumzug, Laternenumzug, Oberrüti, Familie, Kinder, Herbst, Räbeliechtli, Lichterglanz
