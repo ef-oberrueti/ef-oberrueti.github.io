@@ -2,14 +2,14 @@
 layout: default
 title: Spielrausch
 short: Oberrüti spielt - Würfeln, lachen, knobeln! Ein ganzer Tag voller Brettspielspass für Gross und Klein.
-cover: spielrausch-cover.webp  # Bild ohne Datum für die Projektübersicht (Unsplash)
+cover: spielrausch-cover.webp  # eigenes Foto
 flyer: Flyer_Spielrausch_2026.webp
 description: Brettspieltag für die ganze Familie in Oberrüti - Würfeln, lachen, knobeln! Spass für Gross und Klein.
 keywords: Eltern, Spielrausch, Brettspiele, Spielen, Familie, Kinder, Oberrüti, Gesellschaftsspiele, Familientag
 seo_title: "Spielrausch Oberrüti – Brettspieltag für die ganze Familie"
 location: Vereinslokal Oberrüti
 og_image: og/spielrausch-cover.jpg
-cover_alt: Familie spielt gemeinsam ein Brettspiel
+cover_alt: Kinder und Erwachsene spielen an Tischen im Saal Brettspiele
 ---
 **Oberrüti spielt!**
 
