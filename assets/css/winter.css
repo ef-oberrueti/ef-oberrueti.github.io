@@ -5,66 +5,68 @@ body {
   --winter-blue: #4A90E2;
   --winter-ice: #E3F2FD;
   --winter-snow: #FFFFFF;
-  --winter-dark-blue: #1976D2;
+  --winter-dark-blue: #1565C0;
   --winter-light-blue: #BBDEFB;
+  --winter-flake: #8DB8E6;
 
-  /* Statischer winterlicher Gradient (keine Animation) */
-  background-image: linear-gradient(-45deg, var(--winter-light-blue), var(--winter-ice), var(--winter-snow)) !important;
+  /* Kühler Winter-Gradient – Eisblau oben, Schneeweiss in der Mitte */
+  background-image: linear-gradient(to bottom, var(--winter-light-blue), var(--winter-ice) 35%, var(--winter-snow) 70%, #EDF4FB) !important;
   background-size: 100% 100% !important;
   animation: none !important;
 }
 
 /* Schneefall Animation */
+.season-fx {
+  font-size: 1.4em;
+}
+
 .snowflake {
   position: fixed;
-  top: -10px;
+  top: -20px;
   z-index: 9999;
+  pointer-events: none;
   user-select: none;
-  cursor: default;
   animation-name: snowfall;
-  animation-duration: 10s;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
-  color: #FFFFFF;
+  color: var(--winter-flake);
+  text-shadow: 0 0 4px #fff, 0 0 8px rgba(255, 255, 255, 0.8);
   font-size: 1em;
-  opacity: 0.8;
-  text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+  opacity: 0.9;
+  will-change: transform;
 }
 
 @keyframes snowfall {
-  0% {
-    transform: translateY(0vh) rotate(0deg);
-    opacity: 1;
-  }
-  100% {
-    transform: translateY(100vh) rotate(360deg);
-    opacity: 0.3;
-  }
+  0%   { transform: translateY(0vh)   translateX(0px)   rotate(0deg);   opacity: 0.95; }
+  25%  { transform: translateY(26vh)  translateX(15px)  rotate(90deg); }
+  50%  { transform: translateY(52vh)  translateX(-10px) rotate(180deg); }
+  75%  { transform: translateY(78vh)  translateX(12px)  rotate(270deg); }
+  100% { transform: translateY(105vh) translateX(-5px)  rotate(360deg); opacity: 0.3; }
 }
 
-/* Unterschiedliche Schneeflocken-Animationen für natürlicheren Effekt */
-.snowflake:nth-child(1) { left: 10%; animation-duration: 8s; font-size: 1.2em; }
-.snowflake:nth-child(2) { left: 20%; animation-duration: 12s; animation-delay: 1s; font-size: 0.8em; }
-.snowflake:nth-child(3) { left: 30%; animation-duration: 10s; animation-delay: 2s; font-size: 1em; }
-.snowflake:nth-child(4) { left: 40%; animation-duration: 14s; animation-delay: 0.5s; font-size: 1.3em; }
-.snowflake:nth-child(5) { left: 50%; animation-duration: 11s; animation-delay: 3s; font-size: 0.9em; }
-.snowflake:nth-child(6) { left: 60%; animation-duration: 9s; animation-delay: 1.5s; font-size: 1.1em; }
-.snowflake:nth-child(7) { left: 70%; animation-duration: 13s; animation-delay: 2.5s; font-size: 0.7em; }
-.snowflake:nth-child(8) { left: 80%; animation-duration: 10s; animation-delay: 0.8s; font-size: 1.4em; }
-.snowflake:nth-child(9) { left: 90%; animation-duration: 11s; animation-delay: 1.8s; font-size: 1em; }
-.snowflake:nth-child(10) { left: 15%; animation-duration: 12s; animation-delay: 0.3s; font-size: 0.9em; }
-.snowflake:nth-child(11) { left: 25%; animation-duration: 10s; animation-delay: 2.2s; font-size: 1.2em; }
-.snowflake:nth-child(12) { left: 35%; animation-duration: 9s; animation-delay: 1.3s; font-size: 0.8em; }
-.snowflake:nth-child(13) { left: 45%; animation-duration: 13s; animation-delay: 0.6s; font-size: 1.1em; }
-.snowflake:nth-child(14) { left: 55%; animation-duration: 11s; animation-delay: 2.8s; font-size: 0.9em; }
-.snowflake:nth-child(15) { left: 65%; animation-duration: 10s; animation-delay: 1.1s; font-size: 1.3em; }
-.snowflake:nth-child(16) { left: 75%; animation-duration: 12s; animation-delay: 0.9s; font-size: 0.7em; }
-.snowflake:nth-child(17) { left: 85%; animation-duration: 14s; animation-delay: 2.4s; font-size: 1em; }
-.snowflake:nth-child(18) { left: 95%; animation-duration: 9s; animation-delay: 1.6s; font-size: 1.2em; }
-.snowflake:nth-child(19) { left: 5%; animation-duration: 11s; animation-delay: 0.4s; font-size: 0.8em; }
-.snowflake:nth-child(20) { left: 17%; animation-duration: 13s; animation-delay: 2.1s; font-size: 1.1em; }
+/* Unterschiedliche Schneeflocken für natürlicheren Effekt */
+.snowflake:nth-child(1)  { left: 10%; animation-duration: 11s; font-size: 1.2em; }
+.snowflake:nth-child(2)  { left: 20%; animation-duration: 15s; animation-delay: -4s;  font-size: 0.8em; color: #fff; }
+.snowflake:nth-child(3)  { left: 30%; animation-duration: 13s; animation-delay: -8s;  font-size: 1em; }
+.snowflake:nth-child(4)  { left: 40%; animation-duration: 17s; animation-delay: -2s;  font-size: 1.4em; }
+.snowflake:nth-child(5)  { left: 50%; animation-duration: 14s; animation-delay: -10s; font-size: 0.6em; color: #fff; }
+.snowflake:nth-child(6)  { left: 60%; animation-duration: 12s; animation-delay: -6s;  font-size: 1.1em; }
+.snowflake:nth-child(7)  { left: 70%; animation-duration: 16s; animation-delay: -3s;  font-size: 0.7em; }
+.snowflake:nth-child(8)  { left: 80%; animation-duration: 13s; animation-delay: -9s;  font-size: 1.3em; }
+.snowflake:nth-child(9)  { left: 90%; animation-duration: 14s; animation-delay: -1s;  font-size: 1em;   color: #fff; }
+.snowflake:nth-child(10) { left: 15%; animation-duration: 15s; animation-delay: -12s; font-size: 0.6em; }
+.snowflake:nth-child(11) { left: 25%; animation-duration: 12s; animation-delay: -7s;  font-size: 1.2em; }
+.snowflake:nth-child(12) { left: 35%; animation-duration: 11s; animation-delay: -5s;  font-size: 0.8em; color: #fff; }
+.snowflake:nth-child(13) { left: 45%; animation-duration: 16s; animation-delay: -11s; font-size: 1.1em; }
+.snowflake:nth-child(14) { left: 55%; animation-duration: 14s; animation-delay: -2.5s; font-size: 0.6em; }
+.snowflake:nth-child(15) { left: 65%; animation-duration: 13s; animation-delay: -9.5s; font-size: 1.3em; }
+.snowflake:nth-child(16) { left: 75%; animation-duration: 15s; animation-delay: -6.5s; font-size: 0.7em; color: #fff; }
+.snowflake:nth-child(17) { left: 85%; animation-duration: 17s; animation-delay: -13s; font-size: 1em; }
+.snowflake:nth-child(18) { left: 95%; animation-duration: 12s; animation-delay: -3.5s; font-size: 1.2em; }
+.snowflake:nth-child(19) { left: 5%;  animation-duration: 14s; animation-delay: -8.5s; font-size: 0.8em; }
+.snowflake:nth-child(20) { left: 57%; animation-duration: 16s; animation-delay: -0.5s; font-size: 1.1em; color: #fff; }
 
-/* Frostiger Effekt für Event-Karten */
+/* Winterlicher Akzent für Event-Karten */
 ul li .title::before {
   background: var(--winter-blue) !important;
   box-shadow: 0 0 10px rgba(74, 144, 226, 0.3);
@@ -86,12 +88,9 @@ strong {
 }
 
 /* Eisiger Schatten für Bilder */
-.img_small {
-  box-shadow: 0 0 20px rgba(74, 144, 226, 0.4), 10px 10px 5px rgba(74, 144, 226, 0.2) !important;
-}
-
+.img_small,
 .image_block {
-  box-shadow: 0 0 20px rgba(74, 144, 226, 0.4), 10px 10px 5px rgba(74, 144, 226, 0.2) !important;
+  box-shadow: 0 0 20px rgba(74, 144, 226, 0.35), 10px 10px 5px rgba(21, 101, 192, 0.15) !important;
 }
 
 /* Winterlicher Navbar Hintergrund */
@@ -103,4 +102,21 @@ strong {
 .navbar .menu-items {
   background-color: rgba(227, 242, 253, 0.95) !important;
   box-shadow: inset 0 0 2000px rgba(227, 242, 253, 0.9) !important;
+}
+
+/* Saison-Effekte: nicht klickbar, auf dem Handy weniger, bei "Bewegung reduzieren" aus */
+.season-fx > *, .bee {
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .season-fx > :nth-child(n+11) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .season-fx, .bee {
+    display: none;
+  }
 }

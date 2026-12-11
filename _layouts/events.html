@@ -5,33 +5,13 @@
         <title>{{ page.title }}</title>
         <link rel="stylesheet" href="/assets/css/menu25.css">
         <link rel="stylesheet" href="/assets/css/events.css">
-        <link rel="stylesheet" href="/assets/css/herbst.css">
+        {% include season.html part="head" %}
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="keywords" content="{{page.keywords}}">
         <meta name="description" content="{{page.description}}">
       </head>
 <body>
-    <!-- Herbstlaub -->
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
-    <div class="leaf">🍁</div>
-    <div class="leaf">🍂</div>
+    {% include season.html %}
 
     {% include navigation.html %}
     <main class="main">
