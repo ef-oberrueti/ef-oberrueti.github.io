@@ -1,0 +1,100 @@
+{%- comment -%}
+  Suchmaschinen und Vorschau beim Teilen (WhatsApp, Facebook usw.).
+  Pro Seite steuerbar im Front Matter:
+    seo_title:   Titel für Google und Browser-Tab (sonst "Titel · Elternforum Oberrüti")
+    description: Beschreibung für Google und Vorschau
+    og_image:    Vorschaubild unter /assets/img/ (am besten 1200×630 JPG in og/)
+    location:    Ort des Anlasses (Projektseiten), für die Anlässe in Google
+{%- endcomment -%}
+{%- if page.seo_title -%}
+  {%- assign seo_title = page.seo_title -%}
+{%- elsif page.title -%}
+  {%- capture seo_title %}{{ page.title }} · {{ site.title }}{% endcapture -%}
+{%- else -%}
+  {%- assign seo_title = site.title -%}
+{%- endif -%}
+{%- assign seo_desc = page.description | default: page.short | default: site.description | normalize_whitespace | strip -%}
+{%- assign seo_url = page.url | replace: "index.html", "" | absolute_url -%}
+{%- assign seo_img = page.og_image | default: site.og_image -%}
+{%- capture seo_img_url %}{{ site.url }}/assets/img/{{ seo_img }}{% endcapture -%}
+<title>{{ seo_title | strip }}</title>
+    <meta name="description" content="{{ seo_desc | escape }}">
+    <link rel="canonical" href="{{ seo_url }}">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_CH">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:title" content="{{ seo_title | strip | escape }}">
+    <meta property="og:description" content="{{ seo_desc | escape }}">
+    <meta property="og:url" content="{{ seo_url }}">
+    <meta property="og:image" content="{{ seo_img_url | uri_escape }}">
+    <meta property="og:image:alt" content="{{ seo_title | strip | escape }}">
+    <meta name="twitter:card" content="summary_large_image">
+{%- if page.url == "/" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#verein",
+      "name": "{{ site.title }}",
+      "alternateName": "Elternverein Oberrüti",
+      "url": "{{ site.url }}/",
+      "logo": "{{ site.url }}/assets/img/Elternforum.png",
+      "email": "{{ site.email }}",
+      "foundingDate": "2019",
+      "description": {{ site.description | normalize_whitespace | strip | jsonify }},
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "{{ site.ort.plz }}",
+        "addressLocality": "{{ site.ort.gemeinde }}",
+        "addressRegion": "{{ site.ort.kanton }}",
+        "addressCountry": "CH"
+      },
+      "areaServed": { "@type": "City", "name": "{{ site.ort.gemeinde }}" }
+    }
+    </script>
+{%- endif %}
+{%- if page.collection == "events" and page.location %}
+  {%- assign today = site.time | date: "%Y-%m-%d" -%}
+  {%- assign event_items = "" | split: "" -%}
+  {%- for year in site.data.events -%}
+    {%- for event in year[1] -%}
+      {%- assign event_slug = event.link | split: "/" | last | remove: ".html" -%}
+      {%- assign event_end = event.to | default: event.from | date: "%Y-%m-%d" -%}
+      {%- if event_slug == page.slug and event_end >= today -%}
+        {%- assign event_items = event_items | push: event -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- if event_items.size > 0 %}
+    <script type="application/ld+json">
+    [
+    {%- for event in event_items %}
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": {{ event.title | append: " Oberrüti" | jsonify }},
+        "description": {{ event.short | default: seo_desc | jsonify }},
+        "startDate": "{{ event.from | date: "%Y-%m-%d" }}",
+        "endDate": "{{ event.to | default: event.from | date: "%Y-%m-%d" }}",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "image": "{{ seo_img_url | uri_escape }}",
+        "url": "{{ seo_url }}",
+        "location": {
+          "@type": "Place",
+          "name": {{ page.location | jsonify }},
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "{{ site.ort.plz }}",
+            "addressLocality": "{{ site.ort.gemeinde }}",
+            "addressRegion": "{{ site.ort.kanton }}",
+            "addressCountry": "CH"
+          }
+        },
+        "organizer": { "@type": "Organization", "name": "{{ site.title }}", "url": "{{ site.url }}/" }
+      }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+    ]
+    </script>
+  {%- endif %}
+{%- endif %}

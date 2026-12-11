@@ -6,6 +6,10 @@ cover: laternliumzug-cover.webp  # Bild ohne Datum für die Projektübersicht (F
 flyer: laternliumzug.webp
 description: Laternenumzug mit Familie und Freunden durch Oberrüti – eine gemütliche Route mit Waldstrecke und Fackelbeleuchtung.
 keywords: Laternliumzug, Liechtliumzug, Laternenumzug, Oberrüti, Familie, Kinder, Herbst, Räbeliechtli, Lichterglanz
+seo_title: "Laternliumzug Oberrüti – Lichterumzug für Familien"
+location: Oberrüti
+og_image: og/laternliumzug-cover.jpg
+cover_alt: Kinder mit leuchtenden Laternen am Laternliumzug in Oberrüti
 ---
 Kommt alle mit euren Laternen oder Räbeliechtli und lasst Oberrüti im warmen Lichterglanz erstrahlen. Ob Klein oder Gross, alle sind herzlich eingeladen am Liechtliumzug teilzunehmen.
 Wir laufen gemeinsam eine gemütliche Route von etwa 30 Minuten: Die Strecke führt teilweise durch den Wald und ist mit Fackeln beleuchtet

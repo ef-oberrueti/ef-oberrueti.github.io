@@ -4,22 +4,26 @@ title: Turnhalle für Alle
 short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntagmorgen in der Doppelturnhalle.
 cover: turnhalle-cover.webp  # Bild ohne Datum für die Projektübersicht (Foto Doppelturnhalle Oberrüti)
 flyer: Flyer - Turnhalle Für Alle.png
-description: Ein Sonntagvormittag voller Spiel, Spaß und Sport für Kinder der 1. bis 6. Klasse in Oberrüti.
+description: Ein Sonntagvormittag voller Spiel, Spass und Sport für Kinder der 1. bis 6. Klasse in Oberrüti.
 keywords: Eltern, Kinder, Schule, Oberrüti, Turnhalle für Alle, Offene Turnhalle, Sport, Spass
+seo_title: "Turnhalle für Alle Oberrüti – Sonntags-Sport für Primarschulkinder"
+location: Doppelturnhalle Oberrüti
+og_image: og/turnhalle-cover.jpg
+cover_alt: Doppelturnhalle Oberrüti mit Spielgeräten
 ---
 Liebe Schülerinnen und Schüler der **1. bis 6. Klasse** von Oberrüti,
 
-Taucht ein in ein spannendes Abenteuer voller Bewegung, Teamgeist und Spaß! Wir laden euch herzlich ein zu unserem unvergesslichen Event **"Spiel & Spaß" in der Doppelturnhalle**.  
+Taucht ein in ein spannendes Abenteuer voller Bewegung, Teamgeist und Spass! Wir laden euch herzlich ein zu unserem unvergesslichen Event **"Spiel & Spass" in der Doppelturnhalle**.  
 
 Wann? An 4 Sonntagvormittagen im Jahr von **09:30 bis 12:00 Uhr** könnt ihr mit dabei sein und eure Energie voll ausleben.  
 
-Eine **Anmeldung ist nicht erforderlich** – kommt einfach vorbei und genießt eine fantastische Zeit mit euren Freunden. Unsere engagierten Betreuerinnen und Betreuer stehen bereit, um euch in der Turnhalle zu begleiten.  
+Eine **Anmeldung ist nicht erforderlich** – kommt einfach vorbei und geniesst eine fantastische Zeit mit euren Freunden. Unsere engagierten Betreuerinnen und Betreuer stehen bereit, um euch in der Turnhalle zu begleiten.  
 
-Was erwartet euch? Ein abwechslungsreiches Programm mit Hindernisparcours, Unihockey, Fußball, freiem Turnen an den Geräten, Völker- und Brennball – und als krönender Abschluss eine feierliche Siegerehrung mit tollen Preisen! Wie die vergangenen Events zeigen, wird es garantiert nicht langweilig.  
+Was erwartet euch? Ein abwechslungsreiches Programm mit Hindernisparcours, Unihockey, Fussball, freiem Turnen an den Geräten, Völker- und Brennball – und als krönender Abschluss eine feierliche Siegerehrung mit tollen Preisen! Wie die vergangenen Events zeigen, wird es garantiert nicht langweilig.  
 
 Wir bedanken uns herzlich für eure zahlreiche Teilnahme und euer Engagement. Es ist uns eine Freude, mit euch gemeinsam sportliche und spassige Momente zu erleben.  
 
-Sportliche Grüße,  
+Sportliche Grüsse,  
 
 Das "Turnhalle für Alle"-Team vom Elternforum Oberrüti  
 

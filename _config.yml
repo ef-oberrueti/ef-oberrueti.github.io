@@ -25,7 +25,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   Projekten wie dem FerienSpass, dem Kinderflohmarkt, offener Turnhalle für Alle 
   und Elternvorträgen.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://elternforum-oberrueti.ch" # für Sitemap, Canonical-Links und WhatsApp-Vorschau
 twitter_username: 
 github_username:  ef-oberrueti
 
@@ -35,10 +35,30 @@ season: winter
 
 # Link zur WhatsApp-Gruppe (Startseite und Fusszeile)
 whatsapp_url: https://chat.whatsapp.com/FaSC6vr7H86DfS3Vz0kOD1
+# Plugins (auf GitHub Pages erlaubt)
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Angaben für Google (Strukturdaten) und Fusszeile
+ort:
+  plz: "5647"
+  gemeinde: Oberrüti
+  kanton: AG
+  region: Oberfreiamt
+# Bild für die Vorschau beim Teilen (WhatsApp usw.), falls eine Seite kein eigenes hat
+og_image: og/elternforum.jpg
+
 collections:
   events:
     output: true
     permalink: /events/:path
+
+defaults:
+  - scope:
+      path: "assets/**/*.pdf"
+    values:
+      sitemap: false
   
 
 # Build settings
@@ -61,3 +81,11 @@ collections:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Nicht veröffentlichen
+exclude:
+  - CLAUDE.md
+  - Readme.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

@@ -8,11 +8,11 @@
   icon: school
   links:
     - name: Turnhalle für Alle
-      link: /events/turnhalle_fuer_alle.html
+      link: /events/turnhalle_fuer_alle
     - name: FerienSpass
-      link: /events/ferienspass.html
+      link: /events/ferienspass
     - name: Kinder-Flohmi
-      link: /events/buecherflohmarkt.html
+      link: /events/buecherflohmarkt
 - tag: Gross & Klein · ganze Familie
   title: Gemeinsam erleben
   text: Turnen mit den Kleinsten, Spieltage für alle Generationen, Laternliumzug, Austausch unter Eltern und Vorträge zu Familienthemen.
@@ -20,12 +20,12 @@
   icon: family
   links:
     - name: Turnzwerge
-      link: /events/turnzwerge.html
+      link: /events/turnzwerge
     - name: Spielrausch
-      link: /events/spielrausch.html
+      link: /events/spielrausch
     - name: Laternliumzug
-      link: /events/laternliumzug.html
+      link: /events/laternliumzug
     - name: Elternkafi
-      link: /events/elternkafi.html
+      link: /events/elternkafi
     - name: Elternvorträge
-      link: /events/geschwisterstreit.html
+      link: /events/geschwisterstreit

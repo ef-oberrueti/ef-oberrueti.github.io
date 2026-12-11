@@ -4,7 +4,8 @@ permalink: /
 layout: events
 hide_title: true
 keywords: eltern, elternforum, schule, kinder, oberrüti, events, anlässe, flohmarkt, elternkafi, ferienspass, ferienpass, turnhalle, turnhalle für alle, ferien, veranstaltungen, primarschule
-description: Elternforum Oberrüti - Gemeinsam für unsere Kinder und Familien – Austausch, Gemeinschaft und Engagement.
+description: "Das Elternforum Oberrüti (AG) organisiert Turnzwerge, Turnhalle für Alle, FerienSpass, Kinder-Flohmi, Laternliumzug und mehr für Familien im Oberfreiamt."
+seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG"
 ---
 {%- assign months = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
 {%- assign months_short = "Jan,Feb,Mär,Apr,Mai,Jun,Jul,Aug,Sep,Okt,Nov,Dez" | split: "," -%}
@@ -37,7 +38,7 @@ description: Elternforum Oberrüti - Gemeinsam für unsere Kinder und Familien �
         <h2>Für jedes Alter etwas</h2>
         <p>Vom ersten Purzelbaum bis zum Spieltag mit der ganzen Familie – unsere Angebote wachsen mit euren Kindern mit.</p>
       </div>
-      <a class="section-link" href="/projects.html">Alle Projekte →</a>
+      <a class="section-link" href="/projects">Alle Projekte →</a>
     </div>
     <div class="age-grid">
       {%- for g in site.data.altersgruppen %}
@@ -94,7 +95,7 @@ description: Elternforum Oberrüti - Gemeinsam für unsere Kinder und Familien �
         </div>
         <div class="card-body">
           <div class="card-meta">{{ when }}</div>
-          <h3 class="card-title"><a href="/{{ event.link }}">{{ event.title }}</a></h3>
+          <h3 class="card-title"><a href="/{{ event.link | remove: ".html" }}">{{ event.title }}</a></h3>
           {%- if event.short %}
           <p class="card-text">{{ event.short }}</p>
           {%- endif %}
@@ -121,8 +122,8 @@ description: Elternforum Oberrüti - Gemeinsam für unsere Kinder und Familien �
         <p>Als Mitglied entscheidest du selbst, wann, wo und wie häufig du das Elternforum unterstützen möchtest – und lernst dabei viele andere engagierte Eltern kennen.</p>
       </div>
       <div class="cta-actions">
-        <a class="btn btn-light" href="/join.html">Mitglied werden</a>
-        <a class="btn btn-outline-light" href="/about.html">Über den Verein</a>
+        <a class="btn btn-light" href="/join">Mitglied werden</a>
+        <a class="btn btn-outline-light" href="/about">Über den Verein</a>
       </div>
     </div>
   </div>
