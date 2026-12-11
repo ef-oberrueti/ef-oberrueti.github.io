@@ -1,14 +1,12 @@
 # "Für jedes Alter" auf der Startseite.
 # tone: coral, sun, mint, sky oder lilac
 # icon: blocks, school, family (siehe index.html)
-- tag: Kinder · 0 Jahre bis 6. Klasse
+- tag: Primar · 1. bis 6. Klasse
   title: Action & Abenteuer
-  text: Toben in der Turnhalle von den Turnzwergen bis zur 6. Klasse, Sommerkurse in den Ferien und eigene Schätze am Flohmi verkaufen.
+  text: Sonntagmorgen in der Turnhalle, Sommerkurse in den Ferien und eigene Schätze am Flohmi verkaufen.
   tone: sky
   icon: school
   links:
-    - name: Turnzwerge
-      link: /events/turnzwerge.html
     - name: Turnhalle für Alle
       link: /events/turnhalle_fuer_alle.html
     - name: FerienSpass
@@ -17,10 +15,12 @@
       link: /events/buecherflohmarkt.html
 - tag: Gross & Klein · ganze Familie
   title: Gemeinsam erleben
-  text: Spieltage für alle Generationen, Laternliumzug, Austausch unter Eltern und Vorträge zu Familienthemen.
+  text: Turnen mit den Kleinsten, Spieltage für alle Generationen, Laternliumzug, Austausch unter Eltern und Vorträge zu Familienthemen.
   tone: mint
   icon: family
   links:
+    - name: Turnzwerge
+      link: /events/turnzwerge.html
     - name: Spielrausch
       link: /events/spielrausch.html
     - name: Laternliumzug
