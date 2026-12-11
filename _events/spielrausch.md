@@ -2,7 +2,7 @@
 layout: default
 title: Spielrausch
 short: Oberrüti spielt - Würfeln, lachen, knobeln! Ein ganzer Tag voller Brettspielspass für Gross und Klein.
-flyer: Flyer_Spielrausch_2026.png
+flyer: Flyer_Spielrausch_2026.webp
 description: Brettspieltag für die ganze Familie in Oberrüti - Würfeln, lachen, knobeln! Spaß für Groß und Klein.
 keywords: Eltern, Spielrausch, Brettspiele, Spielen, Familie, Kinder, Oberrüti, Gesellschaftsspiele, Familientag
 ---

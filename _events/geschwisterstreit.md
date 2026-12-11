@@ -2,7 +2,7 @@
 layout: default
 title: Vortrag - Geschwisterstreit
 short: Geschwisterstreit als Eltern gut begleiten.
-flyer: Elternkafi.png
+flyer: Elternkafi.webp
 description: Hilfe, unsere Kinder streiten! - Geschwisterstreit als Eltern gut begleiten.
 keywords: Eltern, Vortrag, Streit, Kinder, Schule, Oberrüti, Geschwister, Familie, Referat
 hide_from_projects: true
