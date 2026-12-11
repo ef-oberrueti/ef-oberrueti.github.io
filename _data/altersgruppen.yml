@@ -1,0 +1,37 @@
+# "Für jedes Alter" auf der Startseite.
+# tone: coral, sun, mint, sky oder lilac
+# icon: blocks, school, family (siehe index.html)
+- tag: Klein · 0 bis 6 Jahre
+  title: Spielen & Bewegen
+  text: Für die Kleinsten mit Mami, Papi oder Grosi – toben, klettern und andere Familien kennenlernen.
+  tone: coral
+  icon: blocks
+  links:
+    - name: Turnzwerge
+      link: /events/turnzwerge.html
+    - name: Laternliumzug
+      link: /events/laternliumzug.html
+- tag: Primar · 1. bis 6. Klasse
+  title: Action & Abenteuer
+  text: Sonntagmorgen in der Turnhalle, Sommerkurse in den Ferien und eigene Schätze am Flohmi verkaufen.
+  tone: sky
+  icon: school
+  links:
+    - name: Turnhalle für Alle
+      link: /events/turnhalle_fuer_alle.html
+    - name: FerienSpass
+      link: /events/ferienspass.html
+    - name: Kinder-Flohmi
+      link: /events/buecherflohmarkt.html
+- tag: Gross & Klein · ganze Familie
+  title: Gemeinsam erleben
+  text: Spieltage für alle Generationen, Austausch unter Eltern und Vorträge zu Familienthemen.
+  tone: mint
+  icon: family
+  links:
+    - name: Spielrausch
+      link: /events/spielrausch.html
+    - name: Elternkafi
+      link: /events/elternkafi.html
+    - name: Elternvorträge
+      link: /events/geschwisterstreit.html

@@ -1,17 +1,10 @@
 /* Herbst Theme CSS */
 
-/* Herbstliche Farbpalette */
-body {
-  --herbst-orange: #E67E22;
-  --herbst-red: #C0392B;
-  --herbst-gold: #D4A017;
-  --herbst-brown: #6D4C41;
-  --herbst-cream: #FFF8E1;
-
-  /* Warmer Herbst-Gradient */
-  background-image: linear-gradient(to bottom, #FDEBD0, var(--herbst-cream) 50%, #F5D7A1) !important;
-  background-size: 100% 100% !important;
-  animation: none !important;
+/* Herbstfarben für das Grunddesign (site.css) */
+:root {
+  --season-wash: #fbe3c6;
+  --season-wash-2: #fdf0d5;
+  --season-accent: #B5541B;
 }
 
 /* Laubfall Animation */
@@ -70,47 +63,6 @@ body {
 .leaf:nth-child(18) { left: 95%; animation-duration: 10s; animation-delay: 1.6s; font-size: 1.2em; color: #C0392B; }
 .leaf:nth-child(19) { left: 5%;  animation-duration: 12s; animation-delay: 0.4s; font-size: 0.8em; color: #D4A017; }
 .leaf:nth-child(20) { left: 17%; animation-duration: 14s; animation-delay: 2.1s; font-size: 1.1em; color: #A04000; }
-
-/* Herbstlicher Akzent für Event-Karten */
-ul li .title::before {
-  background: var(--herbst-orange) !important;
-  box-shadow: 0 0 10px rgba(230, 126, 34, 0.3);
-}
-
-/* Herbstlicher Akzent für Links */
-.proj_title {
-  color: var(--herbst-brown) !important;
-}
-
-.proj_title:hover {
-  color: var(--herbst-orange) !important;
-  text-shadow: 0 0 5px rgba(230, 126, 34, 0.3);
-}
-
-/* Herbstliches Strong-Element */
-strong {
-  color: var(--herbst-brown) !important;
-}
-
-/* Warmer Schatten für Bilder */
-.img_small {
-  box-shadow: 0 0 20px rgba(230, 126, 34, 0.35), 10px 10px 5px rgba(192, 57, 43, 0.15) !important;
-}
-
-.image_block {
-  box-shadow: 0 0 20px rgba(230, 126, 34, 0.35), 10px 10px 5px rgba(192, 57, 43, 0.15) !important;
-}
-
-/* Herbstlicher Navbar Hintergrund */
-.nav-container {
-  background-color: rgba(255, 248, 225, 0.9) !important;
-  backdrop-filter: blur(10px);
-}
-
-.navbar .menu-items {
-  background-color: rgba(255, 248, 225, 0.95) !important;
-  box-shadow: inset 0 0 2000px rgba(255, 248, 225, 0.9) !important;
-}
 
 /* Saison-Effekte: nicht klickbar, auf dem Handy weniger, bei "Bewegung reduzieren" aus */
 .season-fx > *, .bee {

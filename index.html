@@ -2,73 +2,172 @@
 title: Willkommen
 permalink: /
 layout: events
+hide_title: true
 keywords: eltern, elternforum, schule, kinder, oberrüti, events, anlässe, flohmarkt, elternkafi, ferienspass, ferienpass, turnhalle, turnhalle für alle, ferien, veranstaltungen, primarschule
 description: Elternforum Oberrüti - Gemeinsam für unsere Kinder und Familien – Austausch, Gemeinschaft und Engagement.
 ---
-<p style="text-align: center;">
-  Willkommen beim Elternforum Oberrüti!
-</p>
-<p style="text-align: center; margin-top: 10pt;"><strong>Gemeinsam für unsere Kinder und Familien – Austausch, Gemeinschaft und Engagement.</strong></p>
-<p style="text-align: center;">Das Elternforum Oberrüti ist eine offene Plattform für Eltern und Kinder der Gemeinde Oberrüti – unabhängig von Alter und Schulpflicht. Unser Ziel ist es, eine lebendige Gemeinschaft zu fördern, in der wir uns austauschen, gegenseitig unterstützen und gemeinsam wertvolle Erlebnisse schaffen.</p>
-<p style="text-align: center; margin-top: 15pt;">
-  <a href="https://chat.whatsapp.com/FaSC6vr7H86DfS3Vz0kOD1" target="_blank" style="text-decoration: none; color: inherit; display: inline-flex; align-items: center; gap: 8px; font-weight: 500;">
-    <span style="background-color: #25D366; border-radius: 50%; padding: 6px; display: inline-flex; align-items: center; justify-content: center;">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="18" height="18" fill="#FFFFFF" aria-hidden="true">
-        <path d="M16 2.667c-7.333 0-13.333 5.92-13.333 13.2 0 2.32.653 4.533 1.787 6.467L2.667 29.333l7.173-1.88c1.88 1.013 4.027 1.547 6.16 1.547 7.333 0 13.333-5.92 13.333-13.2S23.333 2.667 16 2.667m0 24.48c-1.893 0-3.76-.493-5.4-1.44l-.387-.227-4.267 1.12 1.147-4.133-.253-.427C6.2 20.12 5.6 17.96 5.6 15.867c0-5.653 4.693-10.24 10.4-10.24 5.707 0 10.4 4.587 10.4 10.24 0 5.653-4.693 10.24-10.4 10.24m5.68-7.6c-.307-.173-1.813-.96-2.093-1.067-.28-.107-.48-.16-.68.16-.2.32-.787 1.067-.96 1.28-.173.213-.347.24-.653.08-.307-.16-1.307-.48-2.493-1.52-.92-.8-1.547-1.787-1.733-2.107-.187-.32-.02-.493.14-.653.147-.147.307-.373.453-.56.147-.187.2-.32.307-.533.107-.213.053-.4-.027-.56-.08-.16-.68-1.6-.933-2.187-.253-.6-.507-.507-.68-.507-.173 0-.373-.027-.573-.027s-.533.08-.813.373c-.28.293-1.067 1.04-1.067 2.533 0 1.493 1.093 2.933 1.253 3.147.16.213 2.133 3.2 5.173 4.48.72.307 1.28.493 1.707.64.72.227 1.373.2 1.893.12.587-.093 1.813-.747 2.067-1.467.253-.72.253-1.333.173-1.467-.08-.133-.28-.213-.587-.373"/>
-      </svg>
-    </span>
-    <span>Willst du informiert bleiben? Tritt der WhatsApp Gruppe bei.</span>
-  </a>
-</p>
-<h1>kommende Anlässe</h1>
-<ul>
-  {% assign months = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," %}
-  {% for event in site.data.events.y2026 %}
-      {% assign from_month = event.from | date: "%-m" | minus: 1 %}
-      {% assign from_date = event.from | date: "%-d" %}
-      {% assign from_year = event.from | date: "%Y" %}
-      {% assign from_formatted = from_date | append: ". " | append: months[from_month] | append: " " | append: from_year %}
-      {% if event.to %}
-        {% assign to_month = event.to | date: "%-m" | minus: 1 %}
-        {% assign to_date = event.to | date: "%-d" %}
-        {% assign to_year = event.to | date: "%Y" %}
-        {% assign to_formatted = to_date | append: ". " | append: months[to_month] | append: " " | append: to_year %}
-      {% endif %}
-  <li class="event-item" style="--accent-color:#3B3B54;
---bullet:var(--hand_black);" data-event-from="{{ event.from }}" data-event-to="{{ event.to }}">
-      <div class="date">{{ from_formatted }}{% if event.to %} - {{ to_formatted }}{% endif %}</div>
-      <div class="title">
-          <a class="proj_title
-          " href="{{ event.link }}">{{ event.title }}</a>
+{%- assign months = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," -%}
+{%- assign months_short = "Jan,Feb,Mär,Apr,Mai,Jun,Jul,Aug,Sep,Okt,Nov,Dez" | split: "," -%}
+{%- assign weekdays = "So,Mo,Di,Mi,Do,Fr,Sa" | split: "," -%}
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow">Willkommen beim Elternforum Oberrüti!</p>
+      <h1>Gemeinsam für unsere <span class="hl">Kinder und Familien</span></h1>
+      <p class="hero-lead">Das Elternforum Oberrüti ist eine offene Plattform für Eltern und Kinder der Gemeinde Oberrüti – unabhängig von Alter und Schulpflicht. Unser Ziel ist es, eine lebendige Gemeinschaft zu fördern, in der wir uns austauschen, gegenseitig unterstützen und gemeinsam wertvolle Erlebnisse schaffen.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#anlaesse">Kommende Anlässe</a>
+        <a class="btn btn-whatsapp" href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">{% include icon-whatsapp.html %} WhatsApp-Gruppe beitreten</a>
       </div>
-  <div class="descr">
-    <a href="{{ event.link }}">
-        <img src="/assets/img/{{event.cover}}" class="img_small" alt="">
-    </a>
-     <p>{{ event.short }}</p>
+    </div>
+    <div class="hero-visual" id="hero-visual">
+      <span class="hero-blob b1" aria-hidden="true"></span>
+      <span class="hero-blob b2" aria-hidden="true"></span>
+      <span class="hero-blob b3" aria-hidden="true"></span>
+      <img class="hero-logo" src="/assets/img/3.png" alt="" width="320" height="320">
+    </div>
   </div>
-  </li>  
-{% endfor %}
-</ul>
+</section>
+
+<section class="section ages">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Für jedes Alter etwas</h2>
+        <p>Vom ersten Purzelbaum bis zum Spieltag mit der ganzen Familie – unsere Angebote wachsen mit euren Kindern mit.</p>
+      </div>
+      <a class="section-link" href="/projects.html">Alle Projekte →</a>
+    </div>
+    <div class="age-grid">
+      {%- for g in site.data.altersgruppen %}
+      <div class="age-card tone-{{ g.tone }}">
+        <div class="age-icon" aria-hidden="true">
+          {%- if g.icon == "blocks" -%}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><rect x="8" y="3" width="8" height="8" rx="1.5"/></svg>
+          {%- elsif g.icon == "school" -%}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M9 21v-5h6v5"/><path d="M10 8h4"/></svg>
+          {%- else -%}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="6" r="2.5"/><circle cx="17" cy="8" r="2"/><path d="M4 21v-6a4 4 0 0 1 8 0v6"/><path d="M14 21v-4a3 3 0 0 1 6 0v4"/></svg>
+          {%- endif -%}
+        </div>
+        <div class="age-tag">{{ g.tag }}</div>
+        <h3>{{ g.title }}</h3>
+        <p>{{ g.text }}</p>
+        <ul class="age-links">
+          {%- for l in g.links %}
+          <li><a href="{{ l.link }}">{{ l.name }}</a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="anlaesse">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Kommende Anlässe</h2>
+        <p>Keine Anmeldung nötig, wo nicht anders erwähnt – wir freuen uns auf euch!</p>
+      </div>
+    </div>
+
+    <ul class="card-grid" id="event-list">
+      {%- for year in site.data.events %}
+      {%- for event in year[1] %}
+      {%- assign from_month = event.from | date: "%-m" | minus: 1 %}
+      {%- assign from_wd = event.from | date: "%w" | plus: 0 %}
+      {%- capture when -%}
+        {{ weekdays[from_wd] }}, {{ event.from | date: "%-d" }}. {{ months[from_month] }} {{ event.from | date: "%Y" }}
+        {%- if event.to %} – {% assign to_month = event.to | date: "%-m" | minus: 1 %}{{ event.to | date: "%-d" }}. {{ months[to_month] }} {{ event.to | date: "%Y" }}{% endif %}
+      {%- endcapture %}
+      <li class="card event-item" data-event-from="{{ event.from }}" data-event-to="{{ event.to }}">
+        <div class="event-media" style="--img: url('/assets/img/{{ event.cover }}')">
+          <div class="date-badge"><span class="d">{{ event.from | date: "%-d" }}</span><span class="m">{{ months_short[from_month] }}</span></div>
+          <img src="/assets/img/{{ event.cover }}" alt="" loading="lazy">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">{{ when }}</div>
+          <h3 class="card-title"><a href="/{{ event.link }}">{{ event.title }}</a></h3>
+          {%- if event.short %}
+          <p class="card-text">{{ event.short }}</p>
+          {%- endif %}
+          <span class="card-more">Mehr erfahren →</span>
+        </div>
+      </li>
+      {%- endfor %}
+      {%- endfor %}
+    </ul>
+
+    <div class="events-empty" id="events-empty">
+      <p><strong>Zurzeit sind keine weiteren Anlässe geplant.</strong></p>
+      <p>Tritt der WhatsApp-Gruppe bei, dann erfährst du als Erstes, was als Nächstes kommt.</p>
+    </div>
+    <p class="events-all"><a href="/?all#anlaesse" id="events-all-link">Auch vergangene Anlässe anzeigen</a></p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>Mach mit im Elternforum!</h2>
+        <p>Als Mitglied entscheidest du selbst, wann, wo und wie häufig du das Elternforum unterstützen möchtest – und lernst dabei viele andere engagierte Eltern kennen.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light" href="/join.html">Mitglied werden</a>
+        <a class="btn btn-outline-light" href="/about.html">Über den Verein</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <script>
-  document.addEventListener("DOMContentLoaded", function() {
-    const urlParams = new URLSearchParams(window.location.search);
-    if (urlParams.has('all')) {
+  document.addEventListener("DOMContentLoaded", function () {
+    var showAll = new URLSearchParams(window.location.search).has('all');
+    var items = document.querySelectorAll('#event-list .event-item');
+
+    if (showAll) {
+      document.getElementById('events-all-link').style.display = 'none';
+    } else {
+      // Heutiges Datum in Ortszeit als JJJJ-MM-TT, damit ein Anlass am eigenen Tag noch sichtbar bleibt
+      var d = new Date();
+      var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+      items.forEach(function (item) {
+        var end = item.getAttribute('data-event-to') || item.getAttribute('data-event-from');
+        if (end < today) item.remove();
+      });
+    }
+
+    var remaining = document.querySelectorAll('#event-list .event-item');
+    if (!remaining.length) {
+      document.getElementById('events-empty').classList.add('is-visible');
       return;
     }
 
-    const today = new Date();
-    const eventItems = document.querySelectorAll('.event-item');
-
-    eventItems.forEach(item => {
-      const eventFromDate = new Date(item.getAttribute('data-event-from'));
-      const eventToDate = item.getAttribute('data-event-to') ? new Date(item.getAttribute('data-event-to')) : null;
-
-      if ((eventToDate && eventToDate < today) || (!eventToDate && eventFromDate < today)) {
-        //item.style.display = 'none';
-        item.remove();
-      }
-    });
+    // Nächsten Anlass gross im Kopfbereich zeigen
+    if (!showAll) {
+      var first = remaining[0];
+      var link = first.querySelector('.card-title a');
+      var img = first.querySelector('.event-media img');
+      var card = document.createElement('a');
+      card.className = 'next-event';
+      card.href = link.getAttribute('href');
+      card.innerHTML =
+        '<span class="next-label">Nächster Anlass</span>' +
+        '<div class="event-media"></div>' +
+        '<div class="next-body"><div class="next-date"></div><div class="next-title"></div></div>';
+      var media = card.querySelector('.event-media');
+      media.style.cssText = first.querySelector('.event-media').style.cssText;
+      var copy = img.cloneNode();
+      copy.removeAttribute('loading');
+      media.appendChild(copy);
+      card.querySelector('.next-date').textContent = first.querySelector('.card-meta').textContent;
+      card.querySelector('.next-title').textContent = link.textContent;
+      var visual = document.getElementById('hero-visual');
+      visual.querySelector('.hero-logo').replaceWith(card);
+    }
   });
 </script>

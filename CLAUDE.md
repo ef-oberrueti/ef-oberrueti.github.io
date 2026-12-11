@@ -27,7 +27,7 @@ Installs Ruby gems specified in the Gemfile.
 ### Content Management
 
 **Events System**:
-- Events are stored in `_data/events.yml` organized by year (y2023, y2024, y2025)
+- Events are stored in `_data/events.yml` organized by year (y2023 … y2026); the homepage loops over all years
 - Each event entry contains: title, from/to dates, cover image, short description, and link
 - Events are rendered on the homepage (`index.html`) using the `events` layout
 - Client-side JavaScript filters out past events (unless `?all` parameter is present)
@@ -41,20 +41,25 @@ Installs Ruby gems specified in the Gemfile.
 
 **Layouts** (`_layouts/`):
 - `default.html` - Base layout with navigation and main content area
-- `events.html` - Extends default, includes events.css for event-specific styling
+- `events.html` - Extends default without the page title block (used by the homepage)
 
 **Includes** (`_includes/`):
-- `navigation.html` - Site navigation menu
+- `navigation.html` - Site header with logo and navigation (mobile menu toggle)
+- `footer.html` - Site footer
+- `season.html` - Season stylesheet and particles
 
 **Data Files** (`_data/`):
 - `events.yml` - Event entries organized by year
-- `navigation.yml` - Navigation menu items (Home, Projekte, Verein, Mitglied werden)
+- `navigation.yml` - Navigation menu items (Home, Projekte, Verein, Mitglied werden; `cta: true` = highlighted button)
+- `altersgruppen.yml` - "Für jedes Alter" cards on the homepage
 
 ### Assets
 
 **CSS** (`assets/css/`):
-- `menu25.css` - Navigation menu styles
-- `events.css` - Event listing and detail page styles
+- `site.css` - Complete base design (header, homepage, cards, subpages, footer); colors as CSS variables in `:root`
+- `winter.css`, `spring.css`, `herbst.css` - Season themes: particles plus `--season-*` color variables (selected via `season:` in `_config.yml`)
+
+**Fonts** (`assets/fonts/`): Plus Jakarta Sans, self-hosted (no Google Fonts request)
 
 **Images** (`assets/img/`):
 - Event cover images, flyers, and photos
