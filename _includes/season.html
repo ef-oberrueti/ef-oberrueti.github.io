@@ -1,0 +1,14 @@
+{%- assign s = site.data.seasons[site.season] -%}
+{%- if s -%}
+{%- if include.part == "head" -%}
+<link rel="stylesheet" href="/assets/css/{{ s.css }}">
+{%- else -%}
+{{ s.extra }}
+<div class="season-fx" aria-hidden="true">
+{%- assign n = s.symbols | size -%}
+{%- for i in (0..19) -%}{%- assign k = i | modulo: n %}
+    <div class="{{ s.particle }}">{{ s.symbols[k] }}</div>
+{%- endfor %}
+</div>
+{%- endif -%}
+{%- endif -%}

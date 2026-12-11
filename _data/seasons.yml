@@ -1,0 +1,17 @@
+# Saisonale Designs. Welches aktiv ist, steht in _config.yml unter "season".
+# css:      Stylesheet in assets/css/
+# particle: CSS-Klasse der fallenden Elemente
+# symbols:  Zeichen, die der Reihe nach verwendet werden (20 Stück werden erzeugt)
+fruehling:
+  css: spring.css
+  particle: petal
+  symbols: ["❀", "✿", "❁", "✾"]
+  extra: '<div class="bee"><span>🐝</span></div>'
+herbst:
+  css: herbst.css
+  particle: leaf
+  symbols: ["🍁", "🍂"]
+winter:
+  css: winter.css
+  particle: snowflake
+  symbols: ["❄︎", "❅︎", "❆︎"]  # \uFE0E = als Zeichen, nicht als Emoji
