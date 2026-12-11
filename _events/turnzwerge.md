@@ -2,6 +2,7 @@
 layout: default
 title: Turnzwerge
 short: Ein Ort zum Spielen, Bewegen und Lachen für Kinder von 0 bis 6 Jahren in Begleitung von mind. einem Erwachsenen.
+cover: turnzwerge-cover.webp  # Bild ohne Datum für die Projektübersicht (Foto Turnzwerge 2026)
 flyer: Flyer_Turnzwerge_2026.webp
 description: Spiel, Bewegung und Spaß für Kleinkinder von 0-6 Jahren mit Begleitperson in der Doppelturnhalle Oberrüti.
 keywords: Eltern, Turnzwerge, Kinder, Kleinkinder, Turnen, Spielen, Bewegen, Oberrüti, Doppelturnhalle, 0-6 Jahre
@@ -33,9 +34,3 @@ Die Turnzwerge bieten einen Ort zum **Spielen, Bewegen und Lachen** für die Kle
 Wir freuen uns auf zahlreiches Erscheinen und gemeinsame Momente voller Bewegung und Freude!
 
 Das Elternforum Oberrüti-Team
-
-{:refdef: style="text-align: center;"}
-![image](/assets/img/{{page.flyer}}){:width="50%" text-align=center}
-{: refdef}
-
-[Flyer als PDF herunterladen](/assets/img/Flyer_Turnzwerge_2026.pdf){:target="_blank"}

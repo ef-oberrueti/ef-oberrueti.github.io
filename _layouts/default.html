@@ -1,22 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <title>{{ page.title }}</title>
-        <link rel="stylesheet" href="/assets/css/menu25.css">
-        {% include season.html part="head" %}
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="keywords" content="{{page.keywords}}">
-        <meta name="description" content="{{page.description}}">
-      </head>
+<html lang="de-CH">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+    <meta name="keywords" content="{{ page.keywords }}">
+    <meta name="description" content="{{ page.description | default: page.short | default: site.description | strip_newlines | strip }}">
+    <meta name="theme-color" content="#fbf9f5">
+    <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+    <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <script>document.documentElement.className += ' js';</script>
+    <link rel="stylesheet" href="/assets/css/site.css">
+    {% include season.html part="head" %}
+</head>
 <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
     {% include season.html %}
 
     {% include navigation.html %}
-    <main class="main">
-            <h1>{{ page.title }}</h1>
-            {{ content }}
+    <main id="main">
+        {%- if page.hide_title or layout.hide_title %}
+        {{ content }}
+        {%- else %}
+        {%- if page.title %}
+        <section class="page-hero">
+            <div class="wrap wrap-narrow">
+                {%- if page.collection == "events" %}
+                <a class="back-link" href="/projects.html">← Alle Projekte</a>
+                {%- endif %}
+                <h1>{{ page.title }}</h1>
+                {%- if page.short %}
+                <p class="lead">{{ page.short }}</p>
+                {%- endif %}
+            </div>
+        </section>
+        {%- endif %}
+        <div class="page-body">
+            <div class="wrap wrap-narrow">
+                <article class="prose">
+                    {%- if page.collection == "events" and page.cover %}
+                    <img class="page-cover" src="/assets/img/{{ page.cover }}" alt="">
+                    {%- endif %}
+                    {{ content }}
+                </article>
+            </div>
+        </div>
+        {%- endif %}
     </main>
-</body>
 
+    {% include footer.html %}
+</body>
 </html>

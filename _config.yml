@@ -32,6 +32,9 @@ github_username:  ef-oberrueti
 # Saisonales Design: fruehling, herbst oder winter (siehe _data/seasons.yml).
 # Leer lassen für kein Saison-Design.
 season: winter
+
+# Link zur WhatsApp-Gruppe (Startseite und Fusszeile)
+whatsapp_url: https://chat.whatsapp.com/FaSC6vr7H86DfS3Vz0kOD1
 collections:
   events:
     output: true

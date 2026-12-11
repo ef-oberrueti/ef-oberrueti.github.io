@@ -1,0 +1,27 @@
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand">Elternforum Oberrüti</div>
+                <p>Gemeinsam für unsere Kinder und Familien – Austausch, Gemeinschaft und Engagement.</p>
+            </div>
+            <div>
+                <div class="footer-title">Seiten</div>
+                <ul class="footer-list">
+                    {%- for item in site.data.navigation %}
+                    <li><a href="{{ item.link }}">{{ item.name }}</a></li>
+                    {%- endfor %}
+                </ul>
+            </div>
+            <div>
+                <div class="footer-title">Kontakt</div>
+                <ul class="footer-list">
+                    <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+                    <li><a href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">{% include icon-whatsapp.html %} WhatsApp-Gruppe</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-hands" aria-hidden="true"></div>
+        <div class="footer-bottom">© {{ site.time | date: "%Y" }} Elternforum Oberrüti</div>
+    </div>
+</footer>

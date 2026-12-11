@@ -2,15 +2,11 @@
 layout: default
 title: FerienSpass
 short: Mit dem FerienSpass Oberrüti kommt im Sommer keine Langeweile auf!
+cover: josh-eckstein-vajeea9u6k8-unsplash-low.jpg  # Bild ohne Datum für die Projektübersicht
 flyer: flyer-fs-2026.webp
 description: Spannende Sommerferienkurse für Kinder in Oberrüti, organisiert vom Elternforum.
 keywords: Eltern, FerienSpass, Ferienpass, Ferien, Kinder, Schule, Oberrüti, Sport, Spass, Sommer
 ---
-{:refdef: style="text-align: center;"}
-![image](/assets/img/flyer-fs-2026.webp){:width="50%" text-align=center}
-{: refdef}
-
-[Flyer als PDF herunterladen](/assets/img/Flyer_Ferienspass_2026.pdf){:target="_blank"}
 
 Mit dem FerienSpass Oberrüti kommt im Sommer keine Langeweile auf! Wir bieten dir spannende, lehrreiche und knifflige Kurse und dazu noch Kontakt mit tollen Gspänli.
 

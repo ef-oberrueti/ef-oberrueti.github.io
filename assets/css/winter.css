@@ -1,18 +1,11 @@
 /* Winter Theme CSS */
 
-/* Winterliche Farbpalette */
-body {
-  --winter-blue: #4A90E2;
-  --winter-ice: #E3F2FD;
-  --winter-snow: #FFFFFF;
-  --winter-dark-blue: #1565C0;
-  --winter-light-blue: #BBDEFB;
+/* Winterliche Farben für das Grunddesign (site.css) */
+:root {
   --winter-flake: #8DB8E6;
-
-  /* Kühler Winter-Gradient – Eisblau oben, Schneeweiss in der Mitte */
-  background-image: linear-gradient(to bottom, var(--winter-light-blue), var(--winter-ice) 35%, var(--winter-snow) 70%, #EDF4FB) !important;
-  background-size: 100% 100% !important;
-  animation: none !important;
+  --season-wash: #dcebfa;
+  --season-wash-2: #e6f1fc;
+  --season-accent: #1565C0;
 }
 
 /* Schneefall Animation */
@@ -65,44 +58,6 @@ body {
 .snowflake:nth-child(18) { left: 95%; animation-duration: 12s; animation-delay: -3.5s; font-size: 1.2em; }
 .snowflake:nth-child(19) { left: 5%;  animation-duration: 14s; animation-delay: -8.5s; font-size: 0.8em; }
 .snowflake:nth-child(20) { left: 57%; animation-duration: 16s; animation-delay: -0.5s; font-size: 1.1em; color: #fff; }
-
-/* Winterlicher Akzent für Event-Karten */
-ul li .title::before {
-  background: var(--winter-blue) !important;
-  box-shadow: 0 0 10px rgba(74, 144, 226, 0.3);
-}
-
-/* Winterlicher Akzent für Links */
-.proj_title {
-  color: var(--winter-dark-blue) !important;
-}
-
-.proj_title:hover {
-  color: var(--winter-blue) !important;
-  text-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
-}
-
-/* Winterliches Strong-Element */
-strong {
-  color: var(--winter-dark-blue) !important;
-}
-
-/* Eisiger Schatten für Bilder */
-.img_small,
-.image_block {
-  box-shadow: 0 0 20px rgba(74, 144, 226, 0.35), 10px 10px 5px rgba(21, 101, 192, 0.15) !important;
-}
-
-/* Winterlicher Navbar Hintergrund */
-.nav-container {
-  background-color: rgba(227, 242, 253, 0.9) !important;
-  backdrop-filter: blur(10px);
-}
-
-.navbar .menu-items {
-  background-color: rgba(227, 242, 253, 0.95) !important;
-  box-shadow: inset 0 0 2000px rgba(227, 242, 253, 0.9) !important;
-}
 
 /* Saison-Effekte: nicht klickbar, auf dem Handy weniger, bei "Bewegung reduzieren" aus */
 .season-fx > *, .bee {

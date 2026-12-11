@@ -6,3 +6,4 @@
   link: /about.html
 - name: Mitglied werden
   link: /join.html
+  cta: true
