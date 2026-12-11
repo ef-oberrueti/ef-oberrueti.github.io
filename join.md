@@ -1,6 +1,9 @@
 ---
 layout: default
 title: Mitglied werden
+permalink: /join
+seo_title: "Mitglied werden im Elternforum Oberrüti"
+description: "Werde Mitglied im Elternforum Oberrüti und gestalte Anlässe für Kinder und Familien mit – so viel oder so wenig, wie du möchtest."
 ---
 
 Das Elternforum Oberrüti organisiert zahlreiche spannende Angebote für Familien in der Gemeinde – darunter Vorträge, Turnhalle für Alle, Ferienspass und den Kinder-Flohmi. Mit diesen Veranstaltungen schaffen wir wertvolle Erlebnisse für Kinder und Eltern und fördern den Austausch in unserer Gemeinschaft.  

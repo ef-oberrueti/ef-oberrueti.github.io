@@ -74,6 +74,13 @@ Installs Ruby gems specified in the Gemfile.
 - `join.md` - Membership information
 - `404.html` - Error page
 
+### SEO
+
+- `_includes/seo.html` renders title, description, canonical, Open Graph and JSON-LD (Organization on the homepage, Event on event pages for upcoming dates from events.yml; only rendered at build time, so rebuild after adding events)
+- `url` in `_config.yml` must stay set (sitemap, canonical, og:image); `ort:` holds PLZ/Gemeinde/Kanton
+- Plugins: jekyll-sitemap, jekyll-redirect-from (old URLs via `redirect_from:`); own `robots.txt` (Cloudflare prepends its managed content signals)
+- Internal links without `.html` (pages use `permalink: /about` etc.)
+
 ### Site Configuration
 
 **`_config.yml`**:
@@ -103,9 +110,12 @@ Installs Ruby gems specified in the Gemfile.
 layout: default
 title: Event Name
 short: Brief description
-flyer: image-filename.png  # optional
-description: SEO description
-keywords: comma, separated, keywords
+cover: photo.webp  # photo without date
+seo_title: "Event Oberrüti – what it is"  # Google/browser title, include "Oberrüti"
+description: SEO description (Swiss spelling: ss, not ß)
+location: Doppelturnhalle Oberrüti  # needed for Google event data (schema.org Event)
+og_image: og/photo.jpg  # 1200x630 JPG in assets/img/og/ for WhatsApp previews
+cover_alt: What the photo shows
 ---
 [Event content in markdown]
 ```

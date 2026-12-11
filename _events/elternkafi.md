@@ -6,5 +6,9 @@ cover: elternkaffee_opt.jpg  # Bild ohne Datum für die Projektübersicht
 flyer: Elternkafi.webp
 description: Austausch und Kontakte für Eltern bei Kaffee und Kuchen am ersten Schultag in Oberrüti.
 keywords: Eltern, Elternkafi, Kaffee, Kinder, Schule, Oberrüti, 1. Schultag, erster Schultag, Schulstart, Start
+seo_title: "Elternkafi am 1. Schultag · Elternforum Oberrüti"
+location: Schulhaus-Pausenplatz Oberrüti
+og_image: og/elternkaffee_opt.jpg
+cover_alt: Kaffee und Kuchen am Elternkafi
 ---
 Jeweils zum Schulstart präsentiert sich das Elternforum Oberrüti mit einem Stand auf dem Pausenplatz und bietet dadurch die perfekte Möglichkeit für Eltern gemütlich bei einem Kaffee und Kuchen zusammen Kontakte zu knüpfen und sich auszutauschen. Wir freuen uns auf regen Besuch!

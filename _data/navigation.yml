@@ -1,9 +1,9 @@
 - name: Home
   link: /
 - name: Projekte
-  link: /projects.html
+  link: /projects
 - name: Verein
-  link: /about.html
+  link: /about
 - name: Mitglied werden
-  link: /join.html
+  link: /join
   cta: true

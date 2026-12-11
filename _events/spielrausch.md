@@ -4,12 +4,16 @@ title: Spielrausch
 short: Oberrüti spielt - Würfeln, lachen, knobeln! Ein ganzer Tag voller Brettspielspass für Gross und Klein.
 cover: spielrausch-cover.webp  # Bild ohne Datum für die Projektübersicht (Unsplash)
 flyer: Flyer_Spielrausch_2026.webp
-description: Brettspieltag für die ganze Familie in Oberrüti - Würfeln, lachen, knobeln! Spaß für Groß und Klein.
+description: Brettspieltag für die ganze Familie in Oberrüti - Würfeln, lachen, knobeln! Spass für Gross und Klein.
 keywords: Eltern, Spielrausch, Brettspiele, Spielen, Familie, Kinder, Oberrüti, Gesellschaftsspiele, Familientag
+seo_title: "Spielrausch Oberrüti – Brettspieltag für die ganze Familie"
+location: Vereinslokal Oberrüti
+og_image: og/spielrausch-cover.jpg
+cover_alt: Familie spielt gemeinsam ein Brettspiel
 ---
 **Oberrüti spielt!**
 
-Das Elternforum Oberrüti lädt zum ersten **Spielrausch** ein - ein ganzer Tag voller Brettspielspaß für Groß und Klein!
+Das Elternforum Oberrüti lädt zum ersten **Spielrausch** ein - ein ganzer Tag voller Brettspielspass für Gross und Klein!
 
 **Wann?** 25. Oktober 2026, 15:00 – 20:00 Uhr
 
@@ -17,14 +21,14 @@ Das Elternforum Oberrüti lädt zum ersten **Spielrausch** ein - ein ganzer Tag 
 
 **Was ist Spielrausch?**
 
-Würfeln, lachen, knobeln! Der Spielrausch ist ein gemütlicher Brettspieltag, an dem Familien, Freunde und Spielbegeisterte zusammenkommen, um gemeinsam eine bunte Vielfalt an Gesellschaftsspielen zu entdecken und zu genießen.
+Würfeln, lachen, knobeln! Der Spielrausch ist ein gemütlicher Brettspieltag, an dem Familien, Freunde und Spielbegeisterte zusammenkommen, um gemeinsam eine bunte Vielfalt an Gesellschaftsspielen zu entdecken und zu geniessen.
 
 **Was erwartet euch?**
-- Eine große Auswahl an Brettspielen für alle Altersgruppen
+- Eine grosse Auswahl an Brettspielen für alle Altersgruppen
 - Klassiker und neue Spieletrends
 - Spiele für Kinder, Familien und Erwachsene
 - Gemütliche Atmosphäre zum Kennenlernen und Austauschen
-- Spaß für Klein und Groß
+- Spass für Klein und Gross
 
 **Für wen?**
 
