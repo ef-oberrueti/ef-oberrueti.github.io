@@ -22,6 +22,3 @@ Weitere Informationen findest du unter: [ Pro Juventute Feriennet](https://oberr
 
 ## Sponsoren
 Um den FerienSpass durchführen zu können sind wir auf finanzielle Unterstützung angewiesen. Gerne nutzen wir Ihre Spende um den Kindern von Oberrüti ein unvergessliches FerienSpass-Angebot bieten zu können. Unsere Bankverbindung finden sie hier: [Pro Juventute Feriennet - Spende](https://oberrueti.feriennet.projuventute.ch/topics/spende)
-
-![FerienSpass-Team des Elternforums Oberrüti](/assets/img/gruppenfoto-3-zoom.jpg){:width="100%"}
-*von links nach rechts: Bensegger Melanie, Stenz Evelyne, Stadelmann Andrea, Gugelmann Delia*
