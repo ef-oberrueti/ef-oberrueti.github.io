@@ -102,6 +102,7 @@ Installs Ruby gems specified in the Gemfile.
   cover: image-filename.jpg
   short: Brief description
   link: events/event-slug.html
+  provisorisch: true  # optional: date not fixed yet (stamp on the photo + note on the homepage, left out of JSON-LD); delete the line once confirmed
 ```
 
 2. Create a markdown file in `_events/` with the event details:

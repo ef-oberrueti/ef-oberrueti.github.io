@@ -60,7 +60,7 @@
     {%- for event in year[1] -%}
       {%- assign event_slug = event.link | split: "/" | last | remove: ".html" -%}
       {%- assign event_end = event.to | default: event.from | date: "%Y-%m-%d" -%}
-      {%- if event_slug == page.slug and event_end >= today -%}
+      {%- if event_slug == page.slug and event_end >= today and event.provisorisch != true -%}
         {%- assign event_items = event_items | push: event -%}
       {%- endif -%}
     {%- endfor -%}

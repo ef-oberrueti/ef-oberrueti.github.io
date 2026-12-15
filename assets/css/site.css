@@ -798,6 +798,34 @@ strong {
   margin-bottom: 0.3rem;
 }
 
+/* Stempel über dem Foto: Datum noch nicht fix (provisorisch: true in events.yml) */
+.stamp {
+  position: absolute;
+  right: 0.9rem;
+  bottom: 1.5rem;
+  z-index: 2;
+  padding: 0.4rem 0.8rem;
+  border: 3px solid currentColor;
+  border-radius: 8px;
+  outline: 1.5px solid currentColor;
+  outline-offset: -7px;
+  background: rgba(255, 255, 255, 0.86);
+  color: #b3261e;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transform: rotate(-9deg);
+  pointer-events: none;
+}
+
+.tbc-note {
+  margin: -0.75rem 0 1.5rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
 .card-title {
   font-size: 1.25rem;
   font-weight: 800;

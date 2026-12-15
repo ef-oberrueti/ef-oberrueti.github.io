@@ -75,6 +75,8 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
       </div>
     </div>
 
+    <p class="tbc-note" id="tbc-note" hidden>Provisorische Daten können sich noch ändern. Aktuelle Infos gibt's in der <a href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">WhatsApp-Gruppe</a>.</p>
+
     <ul class="card-grid" id="event-list">
       {%- for year in site.data.events %}
       {%- for event in year[1] %}
@@ -92,6 +94,9 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
         <div class="event-media{% if project.cover %} is-photo{% endif %}" style="--img: url('/assets/img/{{ pic }}')">
           <div class="date-badge"><span class="d">{{ event.from | date: "%-d" }}</span><span class="m">{{ months_short[from_month] }}</span></div>
           <img src="/assets/img/{{ pic }}" alt="" loading="lazy">
+          {%- if event.provisorisch %}
+          <span class="stamp">Provisorisch</span>
+          {%- endif %}
         </div>
         <div class="card-body">
           <div class="card-meta">{{ when }}</div>
@@ -152,6 +157,9 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
       return;
     }
 
+    // Hinweis nur zeigen, solange ein sichtbarer Anlass provisorisch ist
+    document.getElementById('tbc-note').hidden = !document.querySelector('#event-list .stamp');
+
     // Nächsten Anlass gross im Kopfbereich zeigen
     if (!showAll) {
       var first = remaining[0];
@@ -170,6 +178,8 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
       var copy = img.cloneNode();
       copy.removeAttribute('loading');
       media.appendChild(copy);
+      var stamp = first.querySelector('.stamp');
+      if (stamp) media.appendChild(stamp.cloneNode(true));
       card.querySelector('.next-date').textContent = first.querySelector('.card-meta').textContent;
       card.querySelector('.next-title').textContent = link.textContent;
       var visual = document.getElementById('hero-visual');
