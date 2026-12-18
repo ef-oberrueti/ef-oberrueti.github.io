@@ -310,9 +310,10 @@ strong {
 }
 
 .date-badge {
-  top: auto;
-  bottom: 0.6rem;
-  left: 0.6rem;
+  top: 0.6rem;
+  bottom: auto;
+  left: auto;
+  right: 0.6rem;
   border-radius: 2px;
   background: var(--accent, var(--ink));
   box-shadow: 0 2px 8px rgba(32, 36, 42, 0.25);
@@ -476,4 +477,33 @@ strong {
 
 #event-list .card:hover {
   box-shadow: none;
+}
+
+/* Logo aus den Flyern (Schriftzug) */
+.brand img {
+  height: 52px;
+  width: auto;
+}
+
+/* Datum oben rechts als Etikett über der Flyer-Kante, damit es keinen Titel verdeckt */
+#event-list .event-media.is-flyer {
+  overflow: visible;
+}
+
+#event-list .date-badge {
+  top: -0.75rem;
+  right: 0.6rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  min-width: 0;
+  padding: 0.3rem 0.6rem;
+}
+
+#event-list .date-badge .d {
+  font-size: 1.05rem;
+}
+
+#event-list .date-badge .m {
+  margin: 0;
 }
