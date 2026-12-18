@@ -268,19 +268,19 @@ strong {
 }
 
 /* Anlass-Karten als Mini-Flyer */
-#event-list {
+.flyer-grid {
   grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
   gap: 2rem 1.5rem;
 }
 
-#event-list .card {
+.flyer-grid .card {
   background: transparent;
   box-shadow: none;
   overflow: visible;
   border-radius: 0;
 }
 
-#event-list .card:hover {
+.flyer-grid .card:hover {
   transform: none;
 }
 
@@ -290,13 +290,13 @@ strong {
   overflow: hidden;
 }
 
-#event-list .event-media.is-flyer {
+.flyer-grid .event-media.is-flyer {
   border-radius: 2px;
   box-shadow: 0 1px 3px rgba(32, 36, 42, 0.12), 0 8px 20px rgba(32, 36, 42, 0.1);
   transition: transform 0.25s, box-shadow 0.25s;
 }
 
-#event-list .card:hover .event-media.is-flyer {
+.flyer-grid .card:hover .event-media.is-flyer {
   transform: translateY(-4px) rotate(-1deg);
   box-shadow: 0 2px 4px rgba(32, 36, 42, 0.12), 0 18px 34px rgba(32, 36, 42, 0.18);
 }
@@ -379,23 +379,23 @@ strong {
   text-align: right;
 }
 
-#event-list .card-body {
+.flyer-grid .card-body {
   padding: 0.9rem 0.1rem 0;
 }
 
-#event-list .card-meta {
+.flyer-grid .card-meta {
   color: var(--accent, var(--teal));
   font-size: 0.85rem;
   margin-bottom: 0.15rem;
 }
 
-#event-list .card-title {
+.flyer-grid .card-title {
   font-size: 1.2rem;
   margin-bottom: 0;
 }
 
-#event-list .card-text,
-#event-list .card-more {
+.flyer-grid .card-text,
+.flyer-grid .card-more {
   display: none;
 }
 
@@ -471,11 +471,11 @@ strong {
   overflow: hidden;
 }
 
-#event-list .card {
+.flyer-grid .card {
   border: 0;
 }
 
-#event-list .card:hover {
+.flyer-grid .card:hover {
   box-shadow: none;
 }
 
@@ -486,11 +486,11 @@ strong {
 }
 
 /* Datum oben rechts als Etikett über der Flyer-Kante, damit es keinen Titel verdeckt */
-#event-list .event-media.is-flyer {
+.flyer-grid .event-media.is-flyer {
   overflow: visible;
 }
 
-#event-list .date-badge {
+.flyer-grid .date-badge {
   top: -0.75rem;
   right: 0.6rem;
   display: flex;
@@ -500,10 +500,17 @@ strong {
   padding: 0.3rem 0.6rem;
 }
 
-#event-list .date-badge .d {
+.flyer-grid .date-badge .d {
   font-size: 1.05rem;
 }
 
-#event-list .date-badge .m {
+.flyer-grid .date-badge .m {
   margin: 0;
+}
+
+/* Projektübersicht: Mini-Flyer mit kurzem Text darunter */
+.flyer-grid .project-card .card-text {
+  display: block;
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
 }

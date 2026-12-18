@@ -81,7 +81,7 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
 
     <p class="tbc-note" id="tbc-note" hidden>Provisorische Daten können sich noch ändern. Aktuelle Infos gibt's in der <a href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">WhatsApp-Gruppe</a>.</p>
 
-    <ul class="card-grid" id="event-list">
+    <ul class="card-grid flyer-grid" id="event-list">
       {%- for year in site.data.events %}
       {%- for event in year[1] %}
       {%- assign from_month = event.from | date: "%-m" | minus: 1 %}
