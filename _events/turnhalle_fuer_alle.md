@@ -1,14 +1,14 @@
 ---
 layout: default
-title: Turnhalle für Alle
+title: Turnhalle für alle
 short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntagmorgen in der Doppelturnhalle.
 cover: turnhalle-cover.webp  # Bild ohne Datum für die Projektübersicht (Foto Doppelturnhalle Oberrüti)
 flyer: Flyer - Turnhalle Für Alle.png
 flyer_pdf: Flyer_TurnhalleFuerAlle_2027.pdf  # Flyer zum Herunterladen (Link unten auf der Seite)
 flyer_label: Flyer 2027 herunterladen (PDF)
 description: Ein Sonntagvormittag voller Spiel, Spass und Sport für Kinder der 1. bis 6. Klasse in Oberrüti.
-keywords: Eltern, Kinder, Schule, Oberrüti, Turnhalle für Alle, Offene Turnhalle, Sport, Spass
-seo_title: "Turnhalle für Alle Oberrüti – Sonntags-Sport für Primarschulkinder"
+keywords: Eltern, Kinder, Schule, Oberrüti, Turnhalle für alle, Offene Turnhalle, Sport, Spass
+seo_title: "Turnhalle für alle Oberrüti – Sonntags-Sport für Primarschulkinder"
 location: Doppelturnhalle Oberrüti
 og_image: og/turnhalle-cover.jpg
 cover_alt: Doppelturnhalle Oberrüti mit Spielgeräten
@@ -27,6 +27,6 @@ Wir bedanken uns herzlich für eure zahlreiche Teilnahme und euer Engagement. Es
 
 Sportliche Grüsse,  
 
-Das "Turnhalle für Alle"-Team vom Elternforum Oberrüti  
+Das "Turnhalle für alle"-Team vom Elternforum Oberrüti  
 
 *Die Kinder werden in der Turnhalle betreut. Versicherung ist Sache des Teilnehmers. Es können Fotos für die Berichtserstattung gemacht werden. Sollten Sie oder Ihr Kind nicht damit  einverstanden sein, im lokalen Anzeiger abgelichtet zu erscheinen, melden Sie uns das bitte direkt beim Event. Wir fragen die Kinder jeweils direkt am Event.*

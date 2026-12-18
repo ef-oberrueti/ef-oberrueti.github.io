@@ -2,12 +2,12 @@
 layout: default
 title: Projekte
 hide_title: true
-keywords: Bücher, Spielzeug, Flohmarkt, Eltern, Elternkafi, Kaffee, FerienSpass, Ferienpass, Ferien, Kinder, Schule, Oberrüti, Turnhalle für Alle, Offene Turnhalle, Sport, Spass, Vorträge, Elternvorträge
+keywords: Bücher, Spielzeug, Flohmarkt, Eltern, Elternkaffi, Kaffee, FerienSpass, Ferienpass, Ferien, Kinder, Schule, Oberrüti, Turnhalle für alle, Offene Turnhalle, Sport, Spass, Vorträge, Elternvorträge
 permalink: /projects
 redirect_from:
   - /events/vortrag  # gelöschte Seite (Vortrag 2026 abgesagt)
 seo_title: "Projekte für Kinder und Familien · Elternforum Oberrüti"
-description: "Alle Angebote des Elternforums Oberrüti für Kleinkinder, Primarschulkinder und die ganze Familie: Turnzwerge, Turnhalle für Alle, FerienSpass, Kinder-Flohmi und mehr."
+description: "Alle Angebote des Elternforums Oberrüti für Kleinkinder, Primarschulkinder und die ganze Familie: Turnzwerge, Turnhalle für alle, FerienSpass, Kinderflohmi und mehr."
 ---
 <section class="page-hero">
   <div class="wrap">
