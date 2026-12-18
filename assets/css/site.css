@@ -378,6 +378,21 @@ strong {
   background: var(--whatsapp);
 }
 
+.btn-outline {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.btn-outline:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.flyer-download {
+  margin-top: 2rem;
+}
+
 .btn-light {
   background: #fff;
   color: var(--ink);

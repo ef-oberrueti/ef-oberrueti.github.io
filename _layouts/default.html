@@ -40,6 +40,11 @@
                     <img class="page-cover" src="/assets/img/{{ page.cover }}" alt="{{ page.cover_alt | default: page.title | escape }}">
                     {%- endif %}
                     {{ content }}
+                    {%- if page.flyer_pdf %}
+                    <p class="flyer-download">
+                        <a class="btn btn-outline" href="/assets/img/{{ page.flyer_pdf }}">{{ page.flyer_label | default: "Flyer herunterladen (PDF)" }}</a>
+                    </p>
+                    {%- endif %}
                 </article>
             </div>
         </div>

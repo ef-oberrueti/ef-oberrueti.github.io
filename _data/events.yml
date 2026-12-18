@@ -177,35 +177,30 @@ y2027:
   - title: Turnzwerge
     from: 2027-01-10
     to:
-    provisorisch: true
     cover: turnzwerge-cover.webp
     short: Ein Ort zum Spielen, Bewegen und Lachen für Kinder von 0 bis 6 Jahren in Begleitung von mind. einem Erwachsenen.
     link: events/turnzwerge.html
   - title: Turnzwerge
     from: 2027-02-21
     to:
-    provisorisch: true
     cover: turnzwerge-cover.webp
     short: Ein Ort zum Spielen, Bewegen und Lachen für Kinder von 0 bis 6 Jahren in Begleitung von mind. einem Erwachsenen.
     link: events/turnzwerge.html
   - title: Turnhalle für Alle
     from: 2027-03-21
     to:
-    provisorisch: true
     cover: turnhalle-cover.webp
     short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntagmorgen in der Doppelturnhalle.
     link: events/turnhalle_fuer_alle.html
   - title: Kinder Flohmi
     from: 2027-05-12
     to:
-    provisorisch: true
     cover: flohmarkt-cover.webp
     short: Ein Flohmarkt speziell für Kinder. Hier können sie ihre Spielsachen und Bücher verkaufen und gleichzeitig neue Schätze entdecken.
     link: events/buecherflohmarkt.html
   - title: Turnhalle für Alle
-    from: 2027-05-16
+    from: 2027-05-23
     to:
-    provisorisch: true
     cover: turnhalle-cover.webp
     short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntagmorgen in der Doppelturnhalle.
     link: events/turnhalle_fuer_alle.html
@@ -219,23 +214,20 @@ y2027:
   - title: Elternkafi
     from: 2027-08-09
     to:
-    provisorisch: true
     cover: elternkaffee_opt.jpg
     short: Erster Schultag! Lerne das Elternforum kennen und triff dich mit anderen Eltern.
     link: events/elternkafi.html
   - title: Turnzwerge
     from: 2027-10-24
     to:
-    provisorisch: true
     cover: turnzwerge-cover.webp
     short: Ein Ort zum Spielen, Bewegen und Lachen für Kinder von 0 bis 6 Jahren in Begleitung von mind. einem Erwachsenen.
     link: events/turnzwerge.html
   - title: Turnhalle für Alle
-    from: 2027-10-31
+    from: 2027-10-24
     to:
-    provisorisch: true
     cover: turnhalle-cover.webp
-    short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntagnachmittag in der Doppelturnhalle.
+    short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntag in der Doppelturnhalle.
     link: events/turnhalle_fuer_alle.html
   - title: Laternliumzug
     from: 2027-11-11
@@ -247,21 +239,18 @@ y2027:
   - title: Spielrausch
     from: 2027-11-13
     to:
-    provisorisch: true
     cover: spielrausch-cover.webp
     short: Oberrüti spielt - Würfeln, lachen, knobeln! Brettspielspass für Gross und Klein.
     link: events/spielrausch.html
   - title: Turnzwerge
     from: 2027-11-21
     to:
-    provisorisch: true
     cover: turnzwerge-cover.webp
     short: Ein Ort zum Spielen, Bewegen und Lachen für Kinder von 0 bis 6 Jahren in Begleitung von mind. einem Erwachsenen.
     link: events/turnzwerge.html
   - title: Turnhalle für Alle
     from: 2027-12-12
     to:
-    provisorisch: true
     cover: turnhalle-cover.webp
     short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntagmorgen in der Doppelturnhalle.
     link: events/turnhalle_fuer_alle.html
