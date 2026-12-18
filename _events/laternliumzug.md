@@ -4,6 +4,7 @@ title: Liechtliumzug
 short: Kommt mit euren Laternen und lasst Oberrüti im Lichterglanz erstrahlen!
 cover: laternliumzug-cover.webp  # Bild ohne Datum für die Projektübersicht (Foto Liechtliumzug 2026)
 flyer: laternliumzug.webp
+flyer_farbe: "#8a6420"  # Akzentfarbe wie auf dem Flyer
 flyer_pdf: Flyer_Liechtliumzug_2027.pdf  # Flyer zum Herunterladen (Link unten auf der Seite)
 flyer_label: Flyer 2027 herunterladen (PDF)
 description: Laternenumzug mit Familie und Freunden durch Oberrüti – eine gemütliche Route mit Waldstrecke und Fackelbeleuchtung.

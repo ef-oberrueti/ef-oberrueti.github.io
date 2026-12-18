@@ -4,6 +4,7 @@ title: Elternkaffi 1. Schultag
 short: Knüpfe am 1. Schultag mit anderen Eltern Kontakte!
 cover: elternkaffee_opt.jpg  # Bild ohne Datum für die Projektübersicht
 flyer: Elternkafi.webp
+flyer_farbe: "#a15a43"  # Akzentfarbe wie auf dem Flyer
 flyer_pdf: Flyer_Elternkafi_2027.pdf  # Flyer zum Herunterladen (Link unten auf der Seite)
 flyer_label: Flyer 2027 herunterladen (PDF)
 description: Austausch und Kontakte für Eltern bei Kaffee und Kuchen am ersten Schultag in Oberrüti.

@@ -4,6 +4,7 @@ title: Spielrausch
 short: Oberrüti spielt - Würfeln, lachen, knobeln! Brettspielspass für Gross und Klein.
 cover: spielrausch-cover.webp  # eigenes Foto
 flyer: Flyer_Spielrausch_2026.webp
+flyer_farbe: "#a24d43"  # Akzentfarbe wie auf dem Flyer
 flyer_pdf: Flyer_Spielrausch_2027.pdf  # Flyer zum Herunterladen (Link unten auf der Seite)
 flyer_label: Flyer 2027 herunterladen (PDF)
 description: Brettspieltag für die ganze Familie in Oberrüti - Würfeln, lachen, knobeln! Spass für Gross und Klein.

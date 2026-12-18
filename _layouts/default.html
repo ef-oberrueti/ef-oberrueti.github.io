@@ -4,12 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% include seo.html %}
-    <meta name="theme-color" content="#fbf9f5">
+    <meta name="theme-color" content="#fcf7f3">
     <link rel="icon" type="image/png" href="/assets/img/favicon.png">
-    <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
     <script>document.documentElement.className += ' js';</script>
     <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
     {% include season.html part="head" %}
+    <link rel="stylesheet" href="/assets/css/flyer-stil.css?v={{ site.time | date: '%s' }}">
 </head>
 <body>
     <a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -21,7 +23,7 @@
         {{ content }}
         {%- else %}
         {%- if page.title %}
-        <section class="page-hero">
+        <section class="page-hero"{% if page.flyer_farbe %} style="--accent: {{ page.flyer_farbe }}"{% endif %}>
             <div class="wrap wrap-narrow">
                 {%- if page.collection == "events" %}
                 <a class="back-link" href="/projects">← Alle Projekte</a>

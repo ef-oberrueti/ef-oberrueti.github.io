@@ -72,8 +72,11 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
       <div>
         <h2>Kommende Anlässe</h2>
         <p>Keine Anmeldung nötig, wo nicht anders erwähnt – wir freuen uns auf euch!</p>
-        <p><a href="/assets/img/Jahresprogramm_2027.pdf">Jahresprogramm 2027 (PDF)</a></p>
       </div>
+      <a class="programm-mini" href="/assets/img/Jahresprogramm_2027.pdf">
+        <img src="/assets/img/flyer-mini/Jahresprogramm_2027.webp" alt="" width="700" height="990" loading="lazy">
+        <span>Jahresprogramm 2027<small>PDF herunterladen</small></span>
+      </a>
     </div>
 
     <p class="tbc-note" id="tbc-note" hidden>Provisorische Daten können sich noch ändern. Aktuelle Infos gibt's in der <a href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">WhatsApp-Gruppe</a>.</p>
@@ -90,11 +93,25 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
       {%- comment %} Foto aus der Projektseite (cover:) bevorzugen, sonst das Bild aus events.yml {% endcomment %}
       {%- assign event_slug = event.link | split: "/" | last | remove: ".html" %}
       {%- assign project = site.events | where: "slug", event_slug | first %}
-      {%- assign pic = project.cover | default: event.cover %}
-      <li class="card event-item" data-event-from="{{ event.from }}" data-event-to="{{ event.to }}">
-        <div class="event-media{% if project.cover %} is-photo{% endif %}" style="--img: url('/assets/img/{{ pic }}')">
+      {%- comment %} Experiment: Mini-Flyer (erste PDF-Seite als WebP in flyer-mini/) statt Foto {% endcomment %}
+      {%- assign accent = project.flyer_farbe | default: "#386f62" %}
+      <li class="card event-item" data-event-from="{{ event.from }}" data-event-to="{{ event.to }}" style="--accent: {{ accent }}">
+        {%- if project.flyer_pdf %}
+        {%- assign mini = project.flyer_pdf | replace: ".pdf", ".webp" %}
+        <div class="event-media is-flyer">
           <div class="date-badge"><span class="d">{{ event.from | date: "%-d" }}</span><span class="m">{{ months_short[from_month] }}</span></div>
-          <img src="/assets/img/{{ pic }}" alt="" loading="lazy">
+          <img src="/assets/img/flyer-mini/{{ mini }}" alt="Flyer {{ event.title | escape }}" width="700" height="990" loading="lazy">
+        {%- else %}
+        <div class="event-media is-flyer flyer-placeholder">
+          <div class="date-badge"><span class="d">{{ event.from | date: "%-d" }}</span><span class="m">{{ months_short[from_month] }}</span></div>
+          <div class="fp-inner">
+            <span class="fp-year">{{ event.from | date: "%Y" }}</span>
+            <span class="fp-bar"></span>
+            <span class="fp-title">{{ event.title }}</span>
+            {%- if event.short %}<span class="fp-short">{{ event.short }}</span>{% endif %}
+            <span class="fp-note">Flyer folgt</span>
+          </div>
+        {%- endif %}
           {%- if event.provisorisch %}
           <span class="stamp">Provisorisch</span>
           {%- endif %}
@@ -165,9 +182,9 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
     if (!showAll) {
       var first = remaining[0];
       var link = first.querySelector('.card-title a');
-      var img = first.querySelector('.event-media img');
       var card = document.createElement('a');
       card.className = 'next-event';
+      card.style.cssText = first.style.cssText;
       card.href = link.getAttribute('href');
       card.innerHTML =
         '<span class="next-label">Nächster Anlass</span>' +
@@ -176,11 +193,11 @@ seo_title: "Elternforum Oberrüti – Elternverein für Familien in Oberrüti AG
       var media = card.querySelector('.event-media');
       media.style.cssText = first.querySelector('.event-media').style.cssText;
       media.className = first.querySelector('.event-media').className;
-      var copy = img.cloneNode();
-      copy.removeAttribute('loading');
-      media.appendChild(copy);
-      var stamp = first.querySelector('.stamp');
-      if (stamp) media.appendChild(stamp.cloneNode(true));
+      media.innerHTML = first.querySelector('.event-media').innerHTML;
+      var badge = media.querySelector('.date-badge');
+      if (badge) badge.remove();
+      var copy = media.querySelector('img');
+      if (copy) copy.removeAttribute('loading');
       card.querySelector('.next-date').textContent = first.querySelector('.card-meta').textContent;
       card.querySelector('.next-title').textContent = link.textContent;
       var visual = document.getElementById('hero-visual');
