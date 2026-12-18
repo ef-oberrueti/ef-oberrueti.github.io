@@ -4,6 +4,7 @@ title: Turnhalle für alle
 short: Die Schülerinnen und Schüler der 1. – 6. Klasse von Oberrüti sind herzlich eingeladen zu Spiel & Spass am Sonntagmorgen in der Doppelturnhalle.
 cover: turnhalle-cover.webp  # Bild ohne Datum für die Projektübersicht (Foto Doppelturnhalle Oberrüti)
 flyer: Flyer - Turnhalle Für Alle.png
+flyer_farbe: "#3d657e"  # Akzentfarbe wie auf dem Flyer
 flyer_pdf: Flyer_TurnhalleFuerAlle_2027.pdf  # Flyer zum Herunterladen (Link unten auf der Seite)
 flyer_label: Flyer 2027 herunterladen (PDF)
 description: Ein Sonntagvormittag voller Spiel, Spass und Sport für Kinder der 1. bis 6. Klasse in Oberrüti.

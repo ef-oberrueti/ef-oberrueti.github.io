@@ -4,6 +4,7 @@ title: Kinderflohmi
 short: Verkaufe deine Spielsachen und Bücher und/oder kauf dir neue :-)
 cover: flohmarkt-cover.webp  # Bild ohne Datum für die Projektübersicht (Foto Kinderflohmi 2026)
 flyer: Flyer_KinderFlohmarkt_2026.webp
+flyer_farbe: "#946120"  # Akzentfarbe wie auf dem Flyer
 flyer_pdf: Flyer_KinderFlohmi_2027.pdf  # Flyer zum Herunterladen (Link unten auf der Seite)
 flyer_label: Flyer 2027 herunterladen (PDF)
 description: Kinder verkaufen und kaufen Bücher und Spielzeug auf dem Schulhaus-Pausenplatz in Oberrüti.

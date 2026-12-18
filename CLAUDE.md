@@ -50,7 +50,8 @@ Installs Ruby gems specified in the Gemfile.
 
 **Data Files** (`_data/`):
 - `events.yml` - Event entries organized by year
-- Event pages may set `cover:` (photo without date): used everywhere (homepage cards, projects overview, top of the event page); flyer images are no longer shown, `cover` in events.yml is only the fallback
+- Homepage cards and projects overview show mini flyers: first page of the event's `flyer_pdf:` rendered to `assets/img/flyer-mini/<same name>.webp` (e.g. `pdftoppm -f 1 -l 1 -scale-to-x 700 -scale-to-y -1 -png`, then WebP). Events without `flyer_pdf:` get a flyer-style placeholder («Flyer folgt»). `flyer_farbe:` sets the event's accent color (from its flyer)
+- Event pages set `cover:` (photo without date), shown at the top of the event page
 - `navigation.yml` - Navigation menu items (Home, Projekte, Verein, Mitglied werden; `cta: true` = highlighted button)
 - `altersgruppen.yml` - "Für jedes Alter" cards on the homepage
 
@@ -58,9 +59,12 @@ Installs Ruby gems specified in the Gemfile.
 
 **CSS** (`assets/css/`):
 - `site.css` - Complete base design (header, homepage, cards, subpages, footer); colors as CSS variables in `:root`
+- `flyer-stil.css` - Loaded after site.css and the season CSS: flyer look (cream paper, Fraunces + Lato, muted accent colors, mini-flyer cards); overrides site.css
 - `winter.css`, `spring.css`, `herbst.css` - Season themes: particles plus `--season-*` color variables (selected via `season:` in `_config.yml`)
 
-**Fonts** (`assets/fonts/`): Plus Jakarta Sans, self-hosted (no Google Fonts request)
+**Fonts** (`assets/fonts/`): Fraunces (headings) and Lato (text) like the flyers, self-hosted (no Google Fonts request); Plus Jakarta Sans is the old site.css fallback
+
+**Logo**: `assets/img/logo-flyer.webp` (script logo taken from the flyer PDFs)
 
 **Images** (`assets/img/`):
 - Event cover images, flyers, and photos
@@ -112,6 +116,8 @@ layout: default
 title: Event Name
 short: Brief description
 cover: photo.webp  # photo without date
+flyer_pdf: Flyer_Event_2027.pdf  # download button; also render assets/img/flyer-mini/Flyer_Event_2027.webp
+flyer_farbe: "#386f62"  # accent color from the flyer
 seo_title: "Event Oberrüti – what it is"  # Google/browser title, include "Oberrüti"
 description: SEO description (Swiss spelling: ss, not ß)
 location: Doppelturnhalle Oberrüti  # needed for Google event data (schema.org Event)
