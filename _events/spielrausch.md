@@ -1,9 +1,11 @@
 ---
 layout: default
 title: Spielrausch
-short: Oberrüti spielt - Würfeln, lachen, knobeln! Ein ganzer Tag voller Brettspielspass für Gross und Klein.
+short: Oberrüti spielt - Würfeln, lachen, knobeln! Brettspielspass für Gross und Klein.
 cover: spielrausch-cover.webp  # eigenes Foto
 flyer: Flyer_Spielrausch_2026.webp
+flyer_pdf: Flyer_Spielrausch_2027.pdf  # Flyer zum Herunterladen (Link unten auf der Seite)
+flyer_label: Flyer 2027 herunterladen (PDF)
 description: Brettspieltag für die ganze Familie in Oberrüti - Würfeln, lachen, knobeln! Spass für Gross und Klein.
 keywords: Eltern, Spielrausch, Brettspiele, Spielen, Familie, Kinder, Oberrüti, Gesellschaftsspiele, Familientag
 seo_title: "Spielrausch Oberrüti – Brettspieltag für die ganze Familie"
@@ -13,9 +15,9 @@ cover_alt: Kinder und Erwachsene spielen an Tischen im Saal Brettspiele
 ---
 **Oberrüti spielt!**
 
-Das Elternforum Oberrüti lädt zum ersten **Spielrausch** ein - ein ganzer Tag voller Brettspielspass für Gross und Klein!
+Das Elternforum Oberrüti lädt zum **Spielrausch** ein - ein Spielenachmittag für Kinder, Eltern, Grosseltern und alle, die gerne spielen!
 
-**Wann?** 25. Oktober 2026, 15:00 – 20:00 Uhr
+**Wann?** Samstag, 13. November 2027 (Uhrzeit folgt)
 
 **Wo?** Vereinslokal Oberrüti
 
@@ -36,6 +38,6 @@ Für alle! Egal ob Spieleneuling oder Brettspielprofi - beim Spielrausch ist jed
 
 **Weitere Informationen folgen.**
 
-Wir freuen uns auf einen spielerischen Tag mit euch!
+Wir freuen uns auf einen spielerischen Nachmittag mit euch!
 
 Euer Elternforum Oberrüti
