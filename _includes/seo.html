@@ -19,7 +19,11 @@
 {%- capture seo_img_url %}{{ site.url }}/assets/img/{{ seo_img }}{% endcapture -%}
 <title>{{ seo_title | strip }}</title>
     <meta name="description" content="{{ seo_desc | escape }}">
+{%- if page.noindex %}
+    <meta name="robots" content="noindex">
+{%- else %}
     <link rel="canonical" href="{{ seo_url }}">
+{%- endif %}
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_CH">
     <meta property="og:site_name" content="{{ site.title }}">
